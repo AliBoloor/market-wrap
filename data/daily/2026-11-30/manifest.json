@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-11-30",
+  "report_type": "Daily Market Wrap",
+  "report_family": "daily",
+  "generated_at": "2026-11-30T21:28:25Z",
+  "market_data_as_of": "2026-11-30T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "source-0",
+      "title": "Closing indexes, technology leadership and global markets",
+      "url": "https://apnews.com/article/8957deb2d799308d1aeada9f4f2dd158",
+      "publisher": "AP",
+      "accessed_at": "2026-11-30T21:28:25Z",
+      "supports": [
+        "Closing indexes, technology leadership and global markets"
+      ]
+    },
+    {
+      "source_id": "source-1",
+      "title": "Friday volatility curve",
+      "url": "https://www.home.saxo/it-it/content/articles/options/the-volatility-curve-flattens---options-brief---30-november-2026-30112026",
+      "publisher": "Saxo",
+      "accessed_at": "2026-11-30T21:28:25Z",
+      "supports": [
+        "Friday volatility curve"
+      ]
+    },
+    {
+      "source_id": "source-2",
+      "title": "Official par yields",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "publisher": "Treasury",
+      "accessed_at": "2026-11-30T21:28:25Z",
+      "supports": [
+        "Official par yields"
+      ]
+    },
+    {
+      "source_id": "source-3",
+      "title": "December 1 manufacturing PMI",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "publisher": "ISM",
+      "accessed_at": "2026-11-30T21:28:25Z",
+      "supports": [
+        "December 1 manufacturing PMI"
+      ]
+    },
+    {
+      "source_id": "source-4",
+      "title": "U.S. trading calendar",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-11-30T21:28:25Z",
+      "supports": [
+        "U.S. trading calendar"
+      ]
+    },
+    {
+      "source_id": "source-5",
+      "title": "Daily bars and technical inputs",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-11-30T21:28:25Z",
+      "supports": [
+        "Daily bars and technical inputs"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/daily/2026-11-30/series/GSPC.json",
+    "data/daily/2026-11-30/series/XLV.json",
+    "data/daily/2026-11-30/series/XLK.json",
+    "data/daily/2026-11-30/series/XLF.json",
+    "data/daily/2026-11-30/series/XLE.json",
+    "data/daily/2026-11-30/series/XLI.json",
+    "data/daily/2026-11-30/series/SPY.json",
+    "data/daily/2026-11-30/series/QQQ.json",
+    "data/daily/2026-11-30/series/IWM.json",
+    "data/daily/2026-11-30/series/TLT.json",
+    "data/daily/2026-11-30/series/VIX.json",
+    "data/daily/2026-11-30/series/TNX.json",
+    "data/daily/2026-11-30/series/DX-Y.NYB.json",
+    "data/daily/2026-11-30/series/GC_F.json",
+    "data/daily/2026-11-30/series/CL_F.json",
+    "data/daily/2026-11-30/series/BTC-USD.json"
+  ],
+  "chart_files": [
+    "public/charts/daily/2026-11-30/GSPC.png",
+    "public/charts/daily/2026-11-30/QQQ.png",
+    "public/charts/daily/2026-11-30/SPY.png",
+    "public/charts/daily/2026-11-30/SPY-vs-TLT.png"
+  ],
+  "warnings": [
+    "Provider timestamps label sessions. Cross-asset cutoffs differ.",
+    "Closing options curve and exchange breadth unavailable."
+  ]
+}
