@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-01",
+  "report_type": "Daily Market Wrap",
+  "report_family": "daily",
+  "generated_at": "2026-12-01T21:35:16Z",
+  "market_data_as_of": "2026-12-01T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "source-0",
+      "title": "U.S. closing indexes, drivers and global markets",
+      "url": "https://apnews.com/article/8350c15ef1bf5669e44ec0e4163d64f9",
+      "publisher": "AP",
+      "accessed_at": "2026-12-01T21:35:16Z",
+      "supports": [
+        "U.S. closing indexes, drivers and global markets"
+      ]
+    },
+    {
+      "source_id": "source-1",
+      "title": "Options brief based on November 30 data",
+      "url": "https://www.home.saxo/content/articles/options/one-day-fear-fades-the-week-stays-priced---options-brief---1-december-2026-01122026",
+      "publisher": "Saxo",
+      "accessed_at": "2026-12-01T21:35:16Z",
+      "supports": [
+        "Options brief based on November 30 data"
+      ]
+    },
+    {
+      "source_id": "source-2",
+      "title": "December 2 economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "publisher": "New York Fed",
+      "accessed_at": "2026-12-01T21:35:16Z",
+      "supports": [
+        "December 2 economic calendar"
+      ]
+    },
+    {
+      "source_id": "source-3",
+      "title": "December 2 earnings",
+      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+      "publisher": "Salesforce",
+      "accessed_at": "2026-12-01T21:35:16Z",
+      "supports": [
+        "December 2 earnings"
+      ]
+    },
+    {
+      "source_id": "source-4",
+      "title": "Regular session and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-12-01T21:35:16Z",
+      "supports": [
+        "Regular session and holidays"
+      ]
+    },
+    {
+      "source_id": "source-5",
+      "title": "Daily bars and technical inputs",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-01T21:35:16Z",
+      "supports": [
+        "Daily bars and technical inputs"
+      ]
+    },
+    {
+      "source_id": "source-6",
+      "title": "Prior-session two-year par yield",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "publisher": "Treasury",
+      "accessed_at": "2026-12-01T21:35:16Z",
+      "supports": [
+        "Prior-session two-year par yield"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/daily/2026-12-01/series/BTC-USD.json",
+    "data/daily/2026-12-01/series/CL_F.json",
+    "data/daily/2026-12-01/series/DX-Y.NYB.json",
+    "data/daily/2026-12-01/series/GC_F.json",
+    "data/daily/2026-12-01/series/GSPC.json",
+    "data/daily/2026-12-01/series/IWM.json",
+    "data/daily/2026-12-01/series/QQQ.json",
+    "data/daily/2026-12-01/series/SPY.json",
+    "data/daily/2026-12-01/series/TLT.json",
+    "data/daily/2026-12-01/series/TNX.json",
+    "data/daily/2026-12-01/series/VIX.json",
+    "data/daily/2026-12-01/series/XLE.json",
+    "data/daily/2026-12-01/series/XLF.json",
+    "data/daily/2026-12-01/series/XLI.json",
+    "data/daily/2026-12-01/series/XLK.json",
+    "data/daily/2026-12-01/series/XLV.json"
+  ],
+  "chart_files": [
+    "public/charts/daily/2026-12-01/GSPC.png",
+    "public/charts/daily/2026-12-01/QQQ.png",
+    "public/charts/daily/2026-12-01/SPY.png",
+    "public/charts/daily/2026-12-01/SPY-vs-TLT.png"
+  ],
+  "warnings": [
+    "Provider daily timestamps label sessions. Cross-asset cutoffs differ.",
+    "December 1 official two-year yield, closing options surface and exchange-wide breadth unverified."
+  ]
+}
