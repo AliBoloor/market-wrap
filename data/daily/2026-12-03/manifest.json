@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-03",
+  "report_type": "Daily Market Wrap",
+  "report_family": "daily",
+  "generated_at": "2026-12-03T21:30:45Z",
+  "market_data_as_of": "2026-12-03T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "source-0",
+      "title": "U.S. closing indexes, drivers and global markets",
+      "url": "https://apnews.com/article/17c2269d42045d58402e51f85057f3de",
+      "publisher": "AP",
+      "accessed_at": "2026-12-03T21:30:45Z",
+      "supports": [
+        "U.S. closing indexes, drivers and global markets"
+      ]
+    },
+    {
+      "source_id": "source-1",
+      "title": "Options brief based on December 1 data",
+      "url": "https://www.home.saxo/content/articles/options/stocks-stop-moving-as-one---options-brief---2-december-2026-02122026",
+      "publisher": "Saxo",
+      "accessed_at": "2026-12-03T21:30:45Z",
+      "supports": [
+        "Options brief based on December 1 data"
+      ]
+    },
+    {
+      "source_id": "source-2",
+      "title": "December 4 economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "publisher": "New York Fed",
+      "accessed_at": "2026-12-03T21:30:45Z",
+      "supports": [
+        "December 4 economic calendar"
+      ]
+    },
+    {
+      "source_id": "source-3",
+      "title": "Regular session and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-12-03T21:30:45Z",
+      "supports": [
+        "Regular session and holidays"
+      ]
+    },
+    {
+      "source_id": "source-4",
+      "title": "Daily bars and technical inputs",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-03T21:30:45Z",
+      "supports": [
+        "Daily bars and technical inputs"
+      ]
+    },
+    {
+      "source_id": "source-5",
+      "title": "Two-year Treasury, 05:00 CET snapshot from Saxo",
+      "url": "https://www.home.saxo/en-gb/content/articles/options/stocks-stop-moving-as-one---options-brief---2-december-2026-02122026",
+      "publisher": "Saxo rates",
+      "accessed_at": "2026-12-03T21:30:45Z",
+      "supports": [
+        "Two-year Treasury, 05:00 CET snapshot from Saxo"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/daily/2026-12-03/series/BTC-USD.json",
+    "data/daily/2026-12-03/series/CL_F.json",
+    "data/daily/2026-12-03/series/DX-Y.NYB.json",
+    "data/daily/2026-12-03/series/GSPC.json",
+    "data/daily/2026-12-03/series/IWM.json",
+    "data/daily/2026-12-03/series/QQQ.json",
+    "data/daily/2026-12-03/series/SPY.json",
+    "data/daily/2026-12-03/series/TLT.json",
+    "data/daily/2026-12-03/series/TNX.json",
+    "data/daily/2026-12-03/series/VIX.json",
+    "data/daily/2026-12-03/series/XLE.json",
+    "data/daily/2026-12-03/series/XLF.json",
+    "data/daily/2026-12-03/series/XLI.json",
+    "data/daily/2026-12-03/series/XLK.json",
+    "data/daily/2026-12-03/series/XLV.json"
+  ],
+  "chart_files": [
+    "public/charts/daily/2026-12-03/GSPC.png",
+    "public/charts/daily/2026-12-03/QQQ.png",
+    "public/charts/daily/2026-12-03/SPY.png",
+    "public/charts/daily/2026-12-03/SPY-vs-TLT.png"
+  ],
+  "warnings": [
+    "Provider daily timestamps label sessions. Cross-asset cutoffs differ.",
+    "Gold series unavailable. Thursday closing two-year yield, options surface and exchange-wide breadth unverified."
+  ]
+}
