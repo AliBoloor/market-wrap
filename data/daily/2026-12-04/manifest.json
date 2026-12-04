@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-04",
+  "report_type": "Daily Market Wrap",
+  "report_family": "daily",
+  "generated_at": "2026-12-04T21:28:03Z",
+  "market_data_as_of": "2026-12-04T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "source-0",
+      "title": "U.S. closing indexes, drivers and global markets",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d",
+      "publisher": "AP",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "U.S. closing indexes, drivers and global markets"
+      ]
+    },
+    {
+      "source_id": "source-1",
+      "title": "Options brief based on December 1 data",
+      "url": "https://www.home.saxo/content/articles/options/stocks-stop-moving-as-one---options-brief---2-december-2026-02122026",
+      "publisher": "Saxo",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "Options brief based on December 1 data"
+      ]
+    },
+    {
+      "source_id": "source-2",
+      "title": "December 7 economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "publisher": "New York Fed",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "December 7 economic calendar"
+      ]
+    },
+    {
+      "source_id": "source-3",
+      "title": "November employment report",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf",
+      "publisher": "BLS",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "November employment report"
+      ]
+    },
+    {
+      "source_id": "source-4",
+      "title": "December FOMC meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "publisher": "Fed",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "December FOMC meeting calendar"
+      ]
+    },
+    {
+      "source_id": "source-5",
+      "title": "Regular session and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "Regular session and holidays"
+      ]
+    },
+    {
+      "source_id": "source-6",
+      "title": "Daily bars and technical inputs",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "Daily bars and technical inputs"
+      ]
+    },
+    {
+      "source_id": "source-7",
+      "title": "Two-year Treasury morning snapshot from Reuters",
+      "url": "https://www.fidelity.com/news/article/us-economy/202612040911RTRSNEWSCOMBINED_KBN3X91NH-OUSBS_1",
+      "publisher": "Reuters",
+      "accessed_at": "2026-12-04T21:28:03Z",
+      "supports": [
+        "Two-year Treasury morning snapshot from Reuters"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/daily/2026-12-04/series/BTC-USD.json",
+    "data/daily/2026-12-04/series/CL_F.json",
+    "data/daily/2026-12-04/series/DX-Y.NYB.json",
+    "data/daily/2026-12-04/series/GC_F.json",
+    "data/daily/2026-12-04/series/GSPC.json",
+    "data/daily/2026-12-04/series/IWM.json",
+    "data/daily/2026-12-04/series/QQQ.json",
+    "data/daily/2026-12-04/series/SPY.json",
+    "data/daily/2026-12-04/series/TLT.json",
+    "data/daily/2026-12-04/series/TNX.json",
+    "data/daily/2026-12-04/series/VIX.json",
+    "data/daily/2026-12-04/series/XLE.json",
+    "data/daily/2026-12-04/series/XLF.json",
+    "data/daily/2026-12-04/series/XLI.json",
+    "data/daily/2026-12-04/series/XLK.json",
+    "data/daily/2026-12-04/series/XLV.json"
+  ],
+  "chart_files": [
+    "public/charts/daily/2026-12-04/GSPC.png",
+    "public/charts/daily/2026-12-04/QQQ.png",
+    "public/charts/daily/2026-12-04/SPY.png",
+    "public/charts/daily/2026-12-04/SPY-vs-TLT.png"
+  ],
+  "warnings": [
+    "Provider daily timestamps label sessions. Cross-asset cutoffs differ.",
+    "Friday closing two-year yield, options surface and exchange-wide breadth unverified."
+  ]
+}
