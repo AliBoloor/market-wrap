@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-15",
+  "report_type": "Daily Market Wrap",
+  "report_family": "daily",
+  "generated_at": "2026-12-15T21:35:00Z",
+  "market_data_as_of": "2026-12-15T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "source-0",
+      "title": "U.S. closing indexes, drivers and global markets",
+      "url": "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381",
+      "publisher": "AP",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "U.S. closing indexes, drivers and global markets"
+      ]
+    },
+    {
+      "source_id": "source-1",
+      "title": "Cboe options and positioning review through December 4",
+      "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision",
+      "publisher": "Cboe",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "Cboe options and positioning review through December 4"
+      ]
+    },
+    {
+      "source_id": "source-2",
+      "title": "December economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "publisher": "New York Fed",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December economic calendar"
+      ]
+    },
+    {
+      "source_id": "source-3",
+      "title": "December FOMC meeting calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "publisher": "Fed",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December FOMC meeting calendar"
+      ]
+    },
+    {
+      "source_id": "source-4",
+      "title": "December 9 earnings release and call",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+      "publisher": "Broadcom",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December 9 earnings release and call"
+      ]
+    },
+    {
+      "source_id": "source-5",
+      "title": "November CPI release",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "publisher": "CPI",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "November CPI release"
+      ]
+    },
+    {
+      "source_id": "source-6",
+      "title": "December 9 FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Decision",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December 9 FOMC statement"
+      ]
+    },
+    {
+      "source_id": "source-7",
+      "title": "December Fed projections",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "publisher": "Projections",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December Fed projections"
+      ]
+    },
+    {
+      "source_id": "source-8",
+      "title": "December 11 par yields",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve",
+      "publisher": "Treasury",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December 11 par yields"
+      ]
+    },
+    {
+      "source_id": "source-9",
+      "title": "December 11 Economic Outlook Symposium",
+      "url": "https://www.chicagofed.org/events/2026/40th-annual-economic-outlook-symposium",
+      "publisher": "Chicago Fed",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December 11 Economic Outlook Symposium"
+      ]
+    },
+    {
+      "source_id": "source-10",
+      "title": "December 15 options commentary based on Monday quotes",
+      "url": "https://campaigns.home.saxo/en-gb/content/articles/options/four-sessions-left-priced-alike---options-brief---15-december-2026-15122026",
+      "publisher": "Saxo",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December 15 options commentary based on Monday quotes"
+      ]
+    },
+    {
+      "source_id": "source-11",
+      "title": "November producer prices",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "publisher": "PPI",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "November producer prices"
+      ]
+    },
+    {
+      "source_id": "source-12",
+      "title": "December 15 overseas market recap",
+      "url": "https://baynews9.com/fl/tampa/ap-top-news/2026/12/15/world-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading",
+      "publisher": "Global",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "December 15 overseas market recap"
+      ]
+    },
+    {
+      "source_id": "source-13",
+      "title": "Regular session and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "Regular session and holidays"
+      ]
+    },
+    {
+      "source_id": "source-14",
+      "title": "Daily bars and technical inputs",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-15T21:35:00Z",
+      "supports": [
+        "Daily bars and technical inputs"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/daily/2026-12-15/series/BTC-USD.json",
+    "data/daily/2026-12-15/series/CL_F.json",
+    "data/daily/2026-12-15/series/DX-Y.NYB.json",
+    "data/daily/2026-12-15/series/GC_F.json",
+    "data/daily/2026-12-15/series/GSPC.json",
+    "data/daily/2026-12-15/series/IWM.json",
+    "data/daily/2026-12-15/series/QQQ.json",
+    "data/daily/2026-12-15/series/SPY.json",
+    "data/daily/2026-12-15/series/TLT.json",
+    "data/daily/2026-12-15/series/TNX.json",
+    "data/daily/2026-12-15/series/VIX.json",
+    "data/daily/2026-12-15/series/XLE.json",
+    "data/daily/2026-12-15/series/XLF.json",
+    "data/daily/2026-12-15/series/XLI.json",
+    "data/daily/2026-12-15/series/XLK.json",
+    "data/daily/2026-12-15/series/XLV.json"
+  ],
+  "chart_files": [
+    "public/charts/daily/2026-12-15/GSPC.png",
+    "public/charts/daily/2026-12-15/QQQ.png",
+    "public/charts/daily/2026-12-15/SPY.png",
+    "public/charts/daily/2026-12-15/SPY-vs-TLT.png"
+  ],
+  "warnings": [
+    "Provider daily timestamps label sessions. Cross-asset cutoffs differ.",
+    "Tuesday closing options surface and exchange-wide breadth unverified."
+  ]
+}
