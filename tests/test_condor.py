@@ -58,3 +58,22 @@ def test_eastern_schedule_tracks_new_york_dst():
     args.update(session=date(2026,11,27),next_session=date(2026,11,30))
     assert not eligibility(datetime.fromisoformat('2026-11-27T19:59:59+00:00'),**args)[0]
     assert eligibility(datetime.fromisoformat('2026-11-27T20:00:00+00:00'),**args)[0]
+
+
+def test_trade_rationale_is_required_distinct_and_escaped():
+    b=bundle()
+    legacy=render_bundle(b)
+    assert 'Trade rationale:' not in legacy
+    b['rationale_required']=True
+    with pytest.raises(ValueError,match='missing trade rationale'):
+        validate_bundle(b)
+    rows=[p for t in b['tickers'] for p in t['levels']]
+    for i,p in enumerate(rows):
+        p['rationale']=f'Conditional thesis {i} <no claim>'
+    s=render_bundle(b)
+    assert s.count('Trade rationale:')==15
+    assert '&lt;no claim&gt;' in s and '<no claim>' not in s
+    rows[1]['rationale']='  '+rows[0]['rationale'].upper()
+    with pytest.raises(ValueError,match='specific to each'):
+        validate_bundle(b)
+    assert render_bundle(bundle())==legacy

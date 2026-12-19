@@ -1,6 +1,6 @@
 # Canadian Economy monthly scheduled-task prompt
 
-Use the repository-scoped `$market-wrap` skill. Determine the date and time in `America/Toronto` and consult official Canadian/TMX calendars before broad research. Publish after the final Canadian equity-market close of the calendar month. Stop if another Canadian trading session remains that month or its validated `canadian-economy` marker exists. This is not a day-to-day Canadian stock wrap.
+Use the repository-scoped `$market-wrap` skill. Determine the date and time in `America/Toronto` and consult official Canadian/TMX calendars before broad research. Choose the latest completed Canadian report month, not necessarily the current calendar month. Resolve its final TMX session and actual close, allowing for the closing auction or any published price-movement extension. Before that close, use the prior completed month. No-op only when its validated `canadian-economy` marker exists; never stamp a current-date placeholder. This is not a day-to-day Canadian stock wrap.
 
 Inspect `docs/report-spec.md`, the source policy, and current schema. Preserve unrelated changes. Write a comprehensive, educational **Canadian Economy** report explaining the month's structural and cyclical trends, key events, policy debate, and outlook.
 

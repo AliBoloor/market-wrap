@@ -33,6 +33,8 @@ def validate_bundle(b):
     for h in b['horizons']:
         if date.fromisoformat(h['start'])!=target or date.fromisoformat(h['end'])<target or type(h['trading_sessions']) is not int or h['trading_sessions']<1:raise ValueError('explicit calendar/session horizon boundaries required')
     if [t['symbol'] for t in b['tickers']]!=list(UNIVERSE):raise ValueError('fixed five-ticker universe required')
+    rationale_required=b.get('rationale_required') is True
+    rationales=set()
     for t in b['tickers']:
         spot=t['spot']
         if isinstance(spot,bool) or not isinstance(spot,(float,int)) or not math.isfinite(spot) or spot<=0:raise ValueError('actual positive spot reference required')
@@ -45,6 +47,14 @@ def validate_bundle(b):
             if p.get('long_put')!=put-5 or p.get('long_call')!=call+5:raise ValueError('both wings exactly five points')
             for key in ('basis','support','resistance','upside','downside','range'):
                 if not p.get(key):raise ValueError('missing technical scenario evidence '+key)
+            if rationale_required or 'rationale' in p:
+                rationale=p.get('rationale')
+                if not isinstance(rationale,str) or not rationale.strip():
+                    raise ValueError('missing trade rationale for '+t['symbol']+' '+p['horizon'])
+                key=' '.join(rationale.casefold().split())
+                if key in rationales:
+                    raise ValueError('trade rationale must be specific to each ticker and horizon')
+                rationales.add(key)
             if any(key in p for key in ('expiry','premium','max_profit','breakeven')):raise ValueError('technical horizons do not select expiry or invent pricing')
             pairs.append((put,call))
         if len(set(pairs))!=3:raise ValueError('do not copy the same bounds across horizons')
@@ -89,7 +99,8 @@ def render_bundle(b):
         out+=f'<p class="condor-trend">{escape(t["trend"])}</p>'
         for p in t['levels']:
             h=next(h for h in b['horizons'] if h['id']==p['horizon'])
-            out+=f'''<div class="condor-row"><div class="condor-copy"><h3>{escape(h['label'])}</h3><p class="condor-window">{h['start']} → {h['end']}</p><p class="condor-legs"><strong>SHORT {p['short_call']:g} CALL</strong> / <strong>LONG {p['long_call']:g} CALL</strong><br><strong>SHORT {p['short_put']:g} PUT</strong> / <strong>LONG {p['long_put']:g} PUT</strong></p><p><b>Support:</b> {escape(p['support'])}<br><b>Resistance:</b> {escape(p['resistance'])}</p><p>{escape(p['basis'])}</p><details><summary>Upside, downside and range conditions</summary><p><b>Upside:</b> {escape(p['upside'])}</p><p><b>Downside:</b> {escape(p['downside'])}</p><p><b>Range:</b> {escape(p['range'])}</p></details></div><div class="condor-visual">{schematic(p,t['spot'])}</div></div>'''
+            rationale=(f'<p class="condor-rationale"><b>Trade rationale:</b> {escape(p["rationale"])}</p>' if 'rationale' in p else '')
+            out+=f'''<div class="condor-row"><div class="condor-copy"><h3>{escape(h['label'])}</h3><p class="condor-window">{h['start']} → {h['end']}</p><p class="condor-legs"><strong>SHORT {p['short_call']:g} CALL</strong> / <strong>LONG {p['long_call']:g} CALL</strong><br><strong>SHORT {p['short_put']:g} PUT</strong> / <strong>LONG {p['long_put']:g} PUT</strong></p><p><b>Support:</b> {escape(p['support'])}<br><b>Resistance:</b> {escape(p['resistance'])}</p><p>{escape(p['basis'])}</p>{rationale}<details><summary>Upside, downside and range conditions</summary><p><b>Upside:</b> {escape(p['upside'])}</p><p><b>Downside:</b> {escape(p['downside'])}</p><p><b>Range:</b> {escape(p['range'])}</p></details></div><div class="condor-visual">{schematic(p,t['spot'])}</div></div>'''
         out+=f'<p class="condor-gamma"><b>Gamma context:</b> {escape(t["gamma_note"])}</p></section>\n\n'
     out+='''## Shared schematic and risk notes
 

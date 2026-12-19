@@ -12,7 +12,7 @@ These prompts separate intelligent research from deterministic GitHub Pages publ
 
 Configure Daily/Weekly/Monthly/Canada with `America/Vancouver`; Trade Ideas must bind `America/New_York` explicitly. The repeated evening attempts provide catch-up after sleep or a temporary outage. Eligibility checks and type-specific completion markers make later attempts no-ops. The monthly tasks run a cheap official-calendar gate on ordinary weekdays because an RRULE cannot reliably encode the last exchange trading day or ad hoc holidays.
 
-Staggering the publication schedules reduces concurrent edits to the shared repository. Monthly checks are limited to the final seven calendar days. If two eligible tasks still overlap, each must stop when the worktree contains overlapping publication changes; a later recurrence can retry after the first push completes. Never force-push.
+Staggering the publication schedules reduces concurrent edits to the shared repository. Each dedicated monthly task checks the latest completed month using its own exchange close and family marker. If a close-day wake is missed, a later invocation can recover the prior month. Daily and Weekly timing and ownership do not change. The November 30, 2026 logs show the last Monthly and Canada dispatches were before the applicable closes; an active configuration is not proof of a post-close run. Verify the native scheduler’s timezone and next dispatch before relying on it. If two eligible tasks still overlap, each must stop when the worktree contains overlapping publication changes; a later recurrence can retry after the first push completes. Never force-push.
 
 ## Trade Ideas — 15:00 Eastern
 

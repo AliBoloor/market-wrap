@@ -1,6 +1,6 @@
 # Monthly Market Wrap scheduled-task prompt
 
-Use the repository-scoped `$market-wrap` skill. Determine the date and time in `America/New_York` and consult the official U.S. exchange calendar before broad research. Publish only after the final U.S. cash close of the calendar month. Stop if another U.S. trading session remains that month or its validated `monthly` marker exists.
+Use the repository-scoped `$market-wrap` skill. Determine the date and time in `America/New_York` and consult the official U.S. exchange calendar before broad research. Choose the latest completed U.S. report month, not necessarily the current calendar month. Resolve its final session and actual close from the official exchange calendar, including early closes. If the current month has another session or its last close has not passed, use the prior completed month. No-op only when its validated `monthly` marker exists; never stamp a current-date placeholder.
 
 Inspect `docs/report-spec.md`, the source policy, and current schema. Preserve unrelated worktree changes. Write one comprehensive **Monthly Market Wrap** explaining the completed month and next-month outlook. Synthesize the evidence; do not concatenate daily news.
 

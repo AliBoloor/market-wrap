@@ -1,5 +1,6 @@
 {
   "policy_version": 4,
+  "rationale_required": true,
   "publication_mode": "eastern-1500",
   "timezone": "America/New_York",
   "refresh_time": "15:00",

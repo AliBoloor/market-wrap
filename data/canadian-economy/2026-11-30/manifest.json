@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-11-30",
+  "report_type": "Canadian Economy",
+  "report_family": "canadian-economy",
+  "generated_at": "2026-12-19T04:25:40Z",
+  "market_data_as_of": "2026-11-30T21:10:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "cdgdp",
+      "title": "Third-quarter 2026 GDP by expenditure",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Third-quarter 2026 GDP by expenditure"
+      ]
+    },
+    {
+      "source_id": "cdind",
+      "title": "September GDP by industry",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130b-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "September GDP by industry"
+      ]
+    },
+    {
+      "source_id": "cdjobs",
+      "title": "October Labour Force Survey",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October Labour Force Survey"
+      ]
+    },
+    {
+      "source_id": "cdcpi",
+      "title": "October Consumer Price Index",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October Consumer Price Index"
+      ]
+    },
+    {
+      "source_id": "cdretail",
+      "title": "September retail trade",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261120/dq261120a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "September retail trade"
+      ]
+    },
+    {
+      "source_id": "boc",
+      "title": "October 28 monetary policy decision",
+      "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October 28 monetary policy decision"
+      ]
+    },
+    {
+      "source_id": "crea",
+      "title": "October home sales",
+      "url": "https://www.crea.ca/media-hub/news/canadian-home-sales-and-prices-hold-steady-in-october/",
+      "publisher": "CREA",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October home sales"
+      ]
+    },
+    {
+      "source_id": "bocmort",
+      "title": "Mortgage renewals research",
+      "url": "https://www.bankofcanada.ca/2026/11/staff-analytical-paper-2026-58/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Mortgage renewals research"
+      ]
+    },
+    {
+      "source_id": "cdtrade",
+      "title": "September merchandise trade",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/dq261104a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "September merchandise trade"
+      ]
+    },
+    {
+      "source_id": "tsxr",
+      "title": "Canadian stocks and oil at month-end",
+      "url": "https://www.reuters.com/markets/europe/tsx-futures-climb-metal-oil-prices-gain-domestic-gdp-data-eyed-2026-11-30/",
+      "publisher": "Reuters",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Canadian stocks and oil at month-end"
+      ]
+    },
+    {
+      "source_id": "finance",
+      "title": "Budget 2026 fiscal outlook",
+      "url": "https://www.budget.canada.ca/2026/report-rapport/anx1-en.html",
+      "publisher": "Finance Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Budget 2026 fiscal outlook"
+      ]
+    },
+    {
+      "source_id": "pbo",
+      "title": "Budget 2026 fiscal anchors assessment",
+      "url": "https://www.pbo-dpb.ca/en/publications/NT-2627-016-S--pbo-assessment-budget-2026-fiscal-anchors-fiscal-sustainability--evaluation-budget-2026-bdpb-cibles-budgetaires-viabilite-financiere",
+      "publisher": "Parliamentary Budget Officer",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Budget 2026 fiscal anchors assessment"
+      ]
+    },
+    {
+      "source_id": "ont",
+      "title": "Ontario fall fiscal plan",
+      "url": "https://news.ontario.ca/en/release/1008214/a_plan_to_protect_ontario",
+      "publisher": "Ontario government",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Ontario fall fiscal plan"
+      ]
+    },
+    {
+      "source_id": "tsx",
+      "title": "November 30 trading report",
+      "url": "https://www.tsx.com/files/trading/daily-trading-report/Daily_Trading_Report_2026-11-30.pdf",
+      "publisher": "TMX",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "November 30 trading report"
+      ]
+    },
+    {
+      "source_id": "fx",
+      "title": "Daily average USD/CAD",
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-10-30&end_date=2026-11-30",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Daily average USD/CAD"
+      ]
+    },
+    {
+      "source_id": "bond2",
+      "title": "Two-year GoC benchmark yield",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?start_date=2026-11-30&end_date=2026-11-30",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Two-year GoC benchmark yield"
+      ]
+    },
+    {
+      "source_id": "bond10",
+      "title": "Ten-year GoC benchmark yield",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?start_date=2026-11-30&end_date=2026-11-30",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Ten-year GoC benchmark yield"
+      ]
+    },
+    {
+      "source_id": "cdcal",
+      "title": "Release schedule",
+      "url": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Release schedule"
+      ]
+    },
+    {
+      "source_id": "boccal",
+      "title": "Policy rate schedule",
+      "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Policy rate schedule"
+      ]
+    },
+    {
+      "source_id": "rbc",
+      "title": "Budget 2026 analysis",
+      "url": "https://www.rbc.com/en/economics/canadian-analysis/provincial-and-fiscal-outlooks/budget-analysis/canadian-budget-2026-windfall-fuels-spending-not-savings/",
+      "publisher": "RBC Economics",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Budget 2026 analysis"
+      ]
+    },
+    {
+      "source_id": "clc",
+      "title": "Worker protections and Budget 2026",
+      "url": "https://canadianlabour.ca/federal-budget-takes-steps-on-affordability-but-leaves-major-gaps-in-worker-protections/",
+      "publisher": "Canadian Labour Congress",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Worker protections and Budget 2026"
+      ]
+    },
+    {
+      "source_id": "ccpa",
+      "title": "Budget incentives and corporate profits",
+      "url": "https://www.policyalternatives.ca/news-research/budget-2026-canada-goes-all-in-on-corporate-profits/",
+      "publisher": "Canadian Centre for Policy Alternatives",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Budget incentives and corporate profits"
+      ]
+    },
+    {
+      "source_id": "fraser",
+      "title": "Budget 2026 spending and competitiveness critique",
+      "url": "https://www.fraserinstitute.org/commentary/carney-budget-follows-same-playbook-canadians-have-seen-more-decade",
+      "publisher": "Fraser Institute",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Budget 2026 spending and competitiveness critique"
+      ]
+    },
+    {
+      "source_id": "tmx",
+      "title": "Canadian market calendar",
+      "url": "https://www.tsx.com/en/trading/calendars-and-trading-hours/calendar",
+      "publisher": "TMX",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Canadian market calendar"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/canadian-economy/2026-11-30/series/month-end-scorecard.json"
+  ],
+  "chart_files": [],
+  "warnings": [
+    "Price, rates and macro vintages described in the report; no December outcomes are used."
+  ]
+}

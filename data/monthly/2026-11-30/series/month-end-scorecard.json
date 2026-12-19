@@ -1,0 +1,137 @@
+{
+  "start": "2026-10-30",
+  "end": "2026-11-30",
+  "rows": [
+    {
+      "symbol": "^GSPC",
+      "first": 7580.06982421875,
+      "last": 7344.72998046875,
+      "pct": -3.104718679478069,
+      "drawdown_pct": -10.121842002950032,
+      "reference": "data/daily/2026-11-30/series/GSPC.json"
+    },
+    {
+      "symbol": "SPY",
+      "first": 755.719970703125,
+      "last": 731.6599731445312,
+      "pct": -3.183718638030464,
+      "drawdown_pct": -10.04160095006016,
+      "reference": "data/daily/2026-11-30/series/SPY.json"
+    },
+    {
+      "symbol": "QQQ",
+      "first": 690.489990234375,
+      "last": 658.1500244140625,
+      "pct": -4.683625581499773,
+      "drawdown_pct": -12.067345693610132,
+      "reference": "data/daily/2026-11-30/series/QQQ.json"
+    },
+    {
+      "symbol": "IWM",
+      "first": 279.3299865722656,
+      "last": 273.3999938964844,
+      "pct": -2.122934507873575,
+      "drawdown_pct": -9.650730484603297,
+      "reference": "data/daily/2026-11-30/series/IWM.json"
+    },
+    {
+      "symbol": "TLT",
+      "first": 81.83999633789062,
+      "last": 81.51000213623047,
+      "pct": -0.4032187395240361,
+      "drawdown_pct": -3.1478792824236046,
+      "reference": "data/daily/2026-11-30/series/TLT.json"
+    },
+    {
+      "symbol": "XLV",
+      "first": 184.8699951171875,
+      "last": 183.3000030517578,
+      "pct": -0.8492411461548888,
+      "drawdown_pct": -6.5485594902087385,
+      "reference": "data/daily/2026-11-30/series/XLV.json"
+    },
+    {
+      "symbol": "XLK",
+      "first": 179.50999450683594,
+      "last": 161.85000610351562,
+      "pct": -9.837885880302776,
+      "drawdown_pct": -16.9906974170391,
+      "reference": "data/daily/2026-11-30/series/XLK.json"
+    },
+    {
+      "symbol": "XLF",
+      "first": 56.5099983215332,
+      "last": 56.81999969482422,
+      "pct": 0.5485779198349139,
+      "drawdown_pct": -7.820947649402266,
+      "reference": "data/daily/2026-11-30/series/XLF.json"
+    },
+    {
+      "symbol": "XLE",
+      "first": 70.0199966430664,
+      "last": 62.220001220703125,
+      "pct": -11.139668375199296,
+      "drawdown_pct": -14.49585575235346,
+      "reference": "data/daily/2026-11-30/series/XLE.json"
+    },
+    {
+      "symbol": "XLI",
+      "first": 167.39999389648438,
+      "last": 166.88999938964844,
+      "pct": -0.30465622785583735,
+      "drawdown_pct": -8.726366780231764,
+      "reference": "data/daily/2026-11-30/series/XLI.json"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "first": 101.87999725341797,
+      "last": 104.43900299072266,
+      "pct": 2.5117842621642072,
+      "drawdown_pct": -0.6353875918752805,
+      "reference": "data/daily/2026-11-30/series/DX-Y.NYB.json"
+    },
+    {
+      "symbol": "GC=F",
+      "first": 3898.89990234375,
+      "last": 3653.10009765625,
+      "pct": -6.304337398858129,
+      "drawdown_pct": -14.560702337009356,
+      "reference": "data/daily/2026-11-30/series/GC_F.json"
+    },
+    {
+      "symbol": "CL=F",
+      "first": 104.12000274658203,
+      "last": 82.66000366210938,
+      "pct": -20.610832230483332,
+      "drawdown_pct": -23.002308822377483,
+      "reference": "data/daily/2026-11-30/series/CL_F.json"
+    },
+    {
+      "symbol": "BTC-USD",
+      "first": 77198.2109375,
+      "last": 58639.73828125,
+      "pct": -24.04002946554683,
+      "drawdown_pct": -27.069799804253392,
+      "reference": "data/daily/2026-11-30/series/BTC-USD.json"
+    }
+  ],
+  "vix": {
+    "oct30": 19.42,
+    "nov30": 21.96,
+    "series": "VIXCLS"
+  },
+  "yields_pct": {
+    "oct30": [
+      4.56,
+      4.94
+    ],
+    "nov30": [
+      4.74,
+      4.93
+    ]
+  },
+  "yield_order": [
+    "two-year",
+    "ten-year"
+  ]
+}

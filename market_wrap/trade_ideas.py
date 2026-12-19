@@ -155,6 +155,9 @@ No track record is assumed from popularity or self-reported results.
 
 def write_ideas(input_path: Path, output_root: Path) -> Path:
     bundle = json.loads(input_path.read_text())
+    if bundle.get('publication_mode') == 'eastern-1500' and (
+            bundle.get('policy_version') != 4 or bundle.get('rationale_required') is not True):
+        raise ValueError('new Trade Ideas require a trade rationale for every ticker and horizon')
     if bundle.get('publication_mode') in ('noon','eastern-1500'):
         if bundle.get('publication_mode') == 'eastern-1500':
             from .condor import eligibility

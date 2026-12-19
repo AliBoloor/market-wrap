@@ -31,6 +31,8 @@ CALL/PUT legs and four prices; adjacent spot-centered schematic with four dashed
 strike lines, all labeled axis ticks and a distinct spot line/marker. Responsive
 wide blocks stack clearly on small screens. No alternative structure menu.
 
+Set `rationale_required: true` in the bundle. Give every ticker/horizon row its own `rationale` paragraph, separate from `basis`: explain why a range-bound short condor fits that horizon, connect each short strike to sourced levels or volatility, and name the price or event behavior that would make it a pass. Do not claim unverified pricing or rich premium.
+
 The USER selects expiries. Do not choose/recommend expirations or gate technical
 rows on next-day listing availability. Technical horizons do not imply selected
 option expiries or promised holding-period profits. Strikes are unverified
@@ -49,6 +51,6 @@ observed dealer book. If unavailable, state the gap; don't infer it from raw OI.
 Save bundle, source manifest and original numerical data. Render via existing
 trade-ideas CLI; run focused policy/layout/payoff tests, publication validation
 and build. Inspect five blocks/15 rows, bold legs, charts/strike labels/spot,
-source timestamps, horizons and shared caveat. Create marker after checks, commit
+source timestamps, horizons, all 15 distinct Trade rationale paragraphs and shared caveat. Create marker after checks, commit
 only intended artifacts, push and confirm exact Pages routes. Preserve prior
 editions and report source/scheduler gaps. No paid-key or external LLM APIs.

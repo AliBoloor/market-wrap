@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-11-30",
+  "report_type": "Monthly Market Wrap",
+  "report_family": "monthly",
+  "generated_at": "2026-12-19T04:25:40Z",
+  "market_data_as_of": "2026-11-30T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "treasprev",
+      "title": "October 30 Treasury par yields",
+      "url": "https://alfred.stlouisfed.org/release?rd=2026-11-02&rid=18",
+      "publisher": "Federal Reserve via ALFRED",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October 30 Treasury par yields"
+      ]
+    },
+    {
+      "source_id": "treasury",
+      "title": "November 30 Treasury par yields",
+      "url": "https://alfred.stlouisfed.org/release?rd=2026-12-01&rid=18",
+      "publisher": "Federal Reserve via ALFRED",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "November 30 Treasury par yields"
+      ]
+    },
+    {
+      "source_id": "vix",
+      "title": "VIX daily official close",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "publisher": "Cboe via FRED",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "VIX daily official close"
+      ]
+    },
+    {
+      "source_id": "gdp",
+      "title": "Q3 GDP second estimate and profits",
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "publisher": "BEA",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Q3 GDP second estimate and profits"
+      ]
+    },
+    {
+      "source_id": "pce",
+      "title": "October income and outlays",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "publisher": "BEA",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October income and outlays"
+      ]
+    },
+    {
+      "source_id": "jobs",
+      "title": "October employment situation",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+      "publisher": "BLS",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October employment situation"
+      ]
+    },
+    {
+      "source_id": "fed",
+      "title": "Minutes of the October FOMC meeting",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Minutes of the October FOMC meeting"
+      ]
+    },
+    {
+      "source_id": "nvidia",
+      "title": "FY2027 third-quarter earnings",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/",
+      "publisher": "NVIDIA",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "FY2027 third-quarter earnings"
+      ]
+    },
+    {
+      "source_id": "global",
+      "title": "Global markets on November 30",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+      "publisher": "Reuters",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Global markets on November 30"
+      ]
+    },
+    {
+      "source_id": "boc",
+      "title": "October 28 monetary policy decision",
+      "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "October 28 monetary policy decision"
+      ]
+    },
+    {
+      "source_id": "ism",
+      "title": "Report on Business schedule",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "publisher": "ISM",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Report on Business schedule"
+      ]
+    },
+    {
+      "source_id": "blscal",
+      "title": "December 2026 release schedule",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "publisher": "BLS",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "December 2026 release schedule"
+      ]
+    },
+    {
+      "source_id": "fedcal",
+      "title": "FOMC calendars",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "FOMC calendars"
+      ]
+    },
+    {
+      "source_id": "boccal",
+      "title": "Policy rate schedule",
+      "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "Policy rate schedule"
+      ]
+    },
+    {
+      "source_id": "nyse",
+      "title": "U.S. exchange calendar",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-12-19T04:25:40Z",
+      "supports": [
+        "U.S. exchange calendar"
+      ]
+    },
+    {
+      "source_id": "archive-GSPC",
+      "title": "SPX cash frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:16.779382+00:00",
+      "supports": [
+        "SPX cash archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-SPY",
+      "title": "SPY frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:17.807046+00:00",
+      "supports": [
+        "SPY archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-QQQ",
+      "title": "QQQ frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:18.009392+00:00",
+      "supports": [
+        "QQQ archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-IWM",
+      "title": "IWM frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:18.178497+00:00",
+      "supports": [
+        "IWM archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-TLT",
+      "title": "TLT frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:18.369309+00:00",
+      "supports": [
+        "TLT archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-XLV",
+      "title": "XLV frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:16.956318+00:00",
+      "supports": [
+        "XLV archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-XLK",
+      "title": "XLK frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:17.117719+00:00",
+      "supports": [
+        "XLK archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-XLF",
+      "title": "XLF frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:17.286447+00:00",
+      "supports": [
+        "XLF archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-XLE",
+      "title": "XLE frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:17.469729+00:00",
+      "supports": [
+        "XLE archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-XLI",
+      "title": "XLI frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:17.626071+00:00",
+      "supports": [
+        "XLI archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-DX-Y.NYB",
+      "title": "Dollar index frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:18.836827+00:00",
+      "supports": [
+        "Dollar index archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-GC_F",
+      "title": "Gold continuous futures frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:19.000736+00:00",
+      "supports": [
+        "Gold continuous futures archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-CL_F",
+      "title": "WTI continuous futures frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:19.160497+00:00",
+      "supports": [
+        "WTI continuous futures archived daily series"
+      ]
+    },
+    {
+      "source_id": "archive-BTC-USD",
+      "title": "Bitcoin daily (provider cutoff) frozen November 30 daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance chart data",
+      "accessed_at": "2026-11-30T21:28:19.311512+00:00",
+      "supports": [
+        "Bitcoin daily (provider cutoff) archived daily series"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/monthly/2026-11-30/series/month-end-scorecard.json",
+    "data/monthly/2026-11-30/series/GSPC.json",
+    "data/monthly/2026-11-30/series/SPY.json",
+    "data/monthly/2026-11-30/series/QQQ.json",
+    "data/monthly/2026-11-30/series/IWM.json",
+    "data/monthly/2026-11-30/series/TLT.json",
+    "data/monthly/2026-11-30/series/XLV.json",
+    "data/monthly/2026-11-30/series/XLK.json",
+    "data/monthly/2026-11-30/series/XLF.json",
+    "data/monthly/2026-11-30/series/XLE.json",
+    "data/monthly/2026-11-30/series/XLI.json",
+    "data/monthly/2026-11-30/series/DX-Y.NYB.json",
+    "data/monthly/2026-11-30/series/GC_F.json",
+    "data/monthly/2026-11-30/series/CL_F.json",
+    "data/monthly/2026-11-30/series/BTC-USD.json",
+    "data/monthly/2026-11-30/technicals.json",
+    "data/monthly/2026-11-30/spx-preparation.md"
+  ],
+  "chart_files": [],
+  "warnings": [
+    "Price, rates and macro vintages described in the report; no December outcomes are used."
+  ]
+}

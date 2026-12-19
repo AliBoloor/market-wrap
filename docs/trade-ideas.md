@@ -71,3 +71,7 @@ unconfirmed: the automation API requires a local thread, and Codex UI access was
 denied. A saved ACTIVE TOML is not evidence of registration/dispatch. Closing
 Daily owns only Daily and cannot overwrite Trade Ideas. Independent date/family
 markers plus the existing atomic publication lock prevent repeated/racing work.
+
+## Trade rationale
+
+Every new 15:00 Eastern bundle sets `rationale_required: true`. Each ticker and horizon has a visible **Trade rationale** explaining why a conditional range trade fits, how its short strikes relate to the evidence, and what invalidates it. The technical `basis` remains separate. No inferred quote, expected profit or chosen expiry. Archived bundles without the field retain their original rendering.
