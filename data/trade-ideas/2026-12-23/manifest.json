@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-23",
+  "report_family": "trade-ideas",
+  "report_type": "Trade Ideas",
+  "generated_at": "2026-12-23T20:00:41.591314+00:00",
+  "market_data_as_of": "2026-12-23T20:00:00+00:00",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "nyse",
+      "title": "NYSE cash-market calendar",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-12-23T20:00:41.591314+00:00",
+      "supports": [
+        "NYSE cash-market calendar"
+      ]
+    },
+    {
+      "source_id": "macro",
+      "title": "December economic release calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+      "publisher": "New York Fed",
+      "accessed_at": "2026-12-23T20:00:41.591314+00:00",
+      "supports": [
+        "December economic release calendar"
+      ]
+    },
+    {
+      "source_id": "history-SPX",
+      "title": "SPX Completed daily history",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-22T21:29:36.023030+00:00",
+      "supports": [
+        "SPX Completed daily history"
+      ]
+    },
+    {
+      "source_id": "intraday-SPX",
+      "title": "SPX Dec. 23 cash-session five-minute bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=5m&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T20:00:40.839024+00:00",
+      "supports": [
+        "SPX Dec. 23 cash-session five-minute bars"
+      ]
+    },
+    {
+      "source_id": "history-QQQ",
+      "title": "QQQ Completed daily history",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-22T21:29:37.434127+00:00",
+      "supports": [
+        "QQQ Completed daily history"
+      ]
+    },
+    {
+      "source_id": "intraday-QQQ",
+      "title": "QQQ Dec. 23 cash-session five-minute bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T20:00:40.983898+00:00",
+      "supports": [
+        "QQQ Dec. 23 cash-session five-minute bars"
+      ]
+    },
+    {
+      "source_id": "history-IWM",
+      "title": "IWM Completed daily history",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-22T21:29:37.721768+00:00",
+      "supports": [
+        "IWM Completed daily history"
+      ]
+    },
+    {
+      "source_id": "intraday-IWM",
+      "title": "IWM Dec. 23 cash-session five-minute bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T20:00:41.158069+00:00",
+      "supports": [
+        "IWM Dec. 23 cash-session five-minute bars"
+      ]
+    },
+    {
+      "source_id": "history-TLT",
+      "title": "TLT Completed daily history",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-22T21:29:37.903132+00:00",
+      "supports": [
+        "TLT Completed daily history"
+      ]
+    },
+    {
+      "source_id": "intraday-TLT",
+      "title": "TLT Dec. 23 cash-session five-minute bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=5d&interval=5m&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T20:00:41.330212+00:00",
+      "supports": [
+        "TLT Dec. 23 cash-session five-minute bars"
+      ]
+    },
+    {
+      "source_id": "history-GLD",
+      "title": "GLD Completed daily history",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=1y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-22T20:02:33.420328+00:00",
+      "supports": [
+        "GLD Completed daily history"
+      ]
+    },
+    {
+      "source_id": "intraday-GLD",
+      "title": "GLD Dec. 23 cash-session five-minute bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=5d&interval=5m&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T20:00:41.477660+00:00",
+      "supports": [
+        "GLD Dec. 23 cash-session five-minute bars"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/trade-ideas/2026-12-23/technical-horizons/GLD-5m.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/GLD-daily.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/GLD-prior-session-5m.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/IWM-5m.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/IWM-daily.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/QQQ-5m.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/QQQ-daily.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/SPX-5m.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/SPX-daily.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/TLT-5m.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/TLT-daily.json",
+    "data/trade-ideas/2026-12-23/technical-horizons/technicals.json",
+    "data/trade-ideas/2026-12-23/ideas.json"
+  ],
+  "chart_files": [],
+  "warnings": [
+    "Gamma and executable option prices unavailable."
+  ]
+}

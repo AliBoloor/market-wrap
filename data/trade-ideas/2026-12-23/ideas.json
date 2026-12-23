@@ -1,0 +1,303 @@
+{
+  "policy_version": 4,
+  "rationale_required": true,
+  "trading_date": "2026-12-23",
+  "next_session": "2026-12-24",
+  "research_cutoff": "2026-12-23T20:00:00+00:00",
+  "data_observed_at": "2026-12-23T20:00:00+00:00",
+  "generated_at": "2026-12-23T20:00:41.591314+00:00",
+  "publication_mode": "eastern-1500",
+  "calendar_source": "https://www.nyse.com/trade/hours-calendars",
+  "calendar_verified": true,
+  "risk_cap_usd": 500,
+  "horizons": [
+    {
+      "id": "next-session",
+      "label": "Next session",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "trading_sessions": 1
+    },
+    {
+      "id": "one-week",
+      "label": "One week",
+      "start": "2026-12-24",
+      "end": "2026-12-30",
+      "trading_sessions": 4
+    },
+    {
+      "id": "one-month",
+      "label": "One month",
+      "start": "2026-12-24",
+      "end": "2027-01-22",
+      "trading_sessions": 19
+    }
+  ],
+  "tickers": [
+    {
+      "symbol": "SPX",
+      "spot": 7360.990234375,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "retrieved_at": "2026-12-22T21:29:36.023030+00:00",
+      "trend": "15:00 ET spot +0.59% versus Dec. 22 close, above 20-session SMA 7220.12, below 50-session SMA 7419.99, below 200-session SMA 7385.07. Last completed bar opened 14:55 ET and ended 15:00 ET. Intraday data retrieved 2026-12-23T20:00:40.839024+00:00.",
+      "gamma_note": "No verified, timestamped dealer gamma estimate or flip level through the cutoff.",
+      "levels": [
+        {
+          "rationale": "SPX fits a conditional range setup if attempts to leave 7277.36\u20137391.49 fail. The prior-session and cutoff extremes sets the boundaries, with the 7275 short put below or at support and the 7395 short call above or at resistance. Pass if Thursday\u2019s claims or core inflation trend release produces a break and holding retest outside the band.",
+          "horizon": "next-session",
+          "short_put": 7275,
+          "long_put": 7270,
+          "short_call": 7395,
+          "long_call": 7400,
+          "support": "7277.36 observed low",
+          "resistance": "7391.49 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 7301.82\u20137362.87. last 1 completed session(s) 7277.36\u20137322.54. minimum distance 0.25 \u00d7 completed 14-session ATR (122.01).",
+          "upside": "Acceptance above 7391.49 breaks the upper corridor and challenges the 7395 short call.",
+          "downside": "Acceptance below 7277.36 breaks the lower corridor and challenges the 7275 short put.",
+          "range": "Repeated rejection at 7277.36 and 7391.49 preserves the corridor."
+        },
+        {
+          "rationale": "SPX fits a conditional range setup if attempts to leave 6885.91\u20137513.51 fail. The five-session range with an atr floor sets the boundaries, with the 6885 short put below or at support and the 7515 short call above or at resistance. Pass if Wednesday\u2019s GDP and income data produces a break and holding retest outside the band.",
+          "horizon": "one-week",
+          "short_put": 6885,
+          "long_put": 6880,
+          "short_call": 7515,
+          "long_call": 7520,
+          "support": "6885.91 observed low",
+          "resistance": "7513.51 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 7301.82\u20137362.87. last 5 completed session(s) 6885.91\u20137366.67. minimum distance 1.25 \u00d7 completed 14-session ATR (122.01).",
+          "upside": "Acceptance above 7513.51 breaks the upper corridor and challenges the 7515 short call.",
+          "downside": "Acceptance below 6885.91 breaks the lower corridor and challenges the 6885 short put.",
+          "range": "Repeated rejection at 6885.91 and 7513.51 preserves the corridor."
+        },
+        {
+          "rationale": "SPX fits a conditional range setup if attempts to leave 6882.66\u20137666.02 fail. The completed month range with an atr floor sets the boundaries, with the 6880 short put below or at support and the 7670 short call above or at resistance. Pass if a sustained break across the holiday and January sessions produces a break and holding retest outside the band.",
+          "horizon": "one-month",
+          "short_put": 6880,
+          "long_put": 6875,
+          "short_call": 7670,
+          "long_call": 7675,
+          "support": "6882.66 observed low",
+          "resistance": "7666.02 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 7301.82\u20137362.87. last 22 completed session(s) 6882.66\u20137427.36. minimum distance 2.5 \u00d7 completed 14-session ATR (122.01). confirmed swing low 6882.66 on 2026-11-20. confirmed swing high 7427.36 on 2026-12-02.",
+          "upside": "Acceptance above 7666.02 breaks the upper corridor and challenges the 7670 short call.",
+          "downside": "Acceptance below 6882.66 breaks the lower corridor and challenges the 6880 short put.",
+          "range": "Repeated rejection at 6882.66 and 7666.02 preserves the corridor."
+        }
+      ]
+    },
+    {
+      "symbol": "QQQ",
+      "spot": 675.0999755859375,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history",
+      "retrieved_at": "2026-12-22T21:29:37.434127+00:00",
+      "trend": "15:00 ET spot +0.88% versus Dec. 22 close, above 20-session SMA 652.72, below 50-session SMA 675.13, below 200-session SMA 687.84. Last completed bar opened 14:55 ET and ended 15:00 ET. Intraday data retrieved 2026-12-23T20:00:40.983898+00:00.",
+      "gamma_note": "No verified, timestamped dealer gamma estimate or flip level through the cutoff.",
+      "levels": [
+        {
+          "rationale": "QQQ fits a conditional range setup if attempts to leave 663.36\u2013679.03 fail. The prior-session and cutoff extremes sets the boundaries, with the 663 short put below or at support and the 680 short call above or at resistance. Pass if a Nasdaq-100 move that holds beyond the cutoff range produces a break and holding retest outside the band.",
+          "horizon": "next-session",
+          "short_put": 663,
+          "long_put": 658,
+          "short_call": 680,
+          "long_call": 685,
+          "support": "663.36 observed low",
+          "resistance": "679.03 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 666.40\u2013675.20. last 1 completed session(s) 663.36\u2013670.27. minimum distance 0.25 \u00d7 completed 14-session ATR (15.73).",
+          "upside": "Acceptance above 679.03 breaks the upper corridor and challenges the 680 short call.",
+          "downside": "Acceptance below 663.36 breaks the lower corridor and challenges the 663 short put.",
+          "range": "Repeated rejection at 663.36 and 679.03 preserves the corridor."
+        },
+        {
+          "rationale": "QQQ fits a conditional range setup if attempts to leave 627.83\u2013694.77 fail. The five-session range with an atr floor sets the boundaries, with the 627 short put below or at support and the 695 short call above or at resistance. Pass if an equity repricing following the abbreviated session produces a break and holding retest outside the band.",
+          "horizon": "one-week",
+          "short_put": 627,
+          "long_put": 622,
+          "short_call": 695,
+          "long_call": 700,
+          "support": "627.83 observed low",
+          "resistance": "694.77 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 666.40\u2013675.20. last 5 completed session(s) 627.83\u2013681.60. minimum distance 1.25 \u00d7 completed 14-session ATR (15.73).",
+          "upside": "Acceptance above 694.77 breaks the upper corridor and challenges the 695 short call.",
+          "downside": "Acceptance below 627.83 breaks the lower corridor and challenges the 627 short put.",
+          "range": "Repeated rejection at 627.83 and 694.77 preserves the corridor."
+        },
+        {
+          "rationale": "QQQ fits a conditional range setup if attempts to leave 606.23\u2013714.43 fail. The completed month range with an atr floor sets the boundaries, with the 606 short put below or at support and the 715 short call above or at resistance. Pass if a sustained growth-stock trend through January produces a break and holding retest outside the band.",
+          "horizon": "one-month",
+          "short_put": 606,
+          "long_put": 601,
+          "short_call": 715,
+          "long_call": 720,
+          "support": "606.23 observed low",
+          "resistance": "714.43 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 666.40\u2013675.20. last 22 completed session(s) 606.23\u2013681.60. minimum distance 2.5 \u00d7 completed 14-session ATR (15.73). confirmed swing low 606.23 on 2026-11-20. confirmed swing high 675.47 on 2026-12-03.",
+          "upside": "Acceptance above 714.43 breaks the upper corridor and challenges the 715 short call.",
+          "downside": "Acceptance below 606.23 breaks the lower corridor and challenges the 606 short put.",
+          "range": "Repeated rejection at 606.23 and 714.43 preserves the corridor."
+        }
+      ]
+    },
+    {
+      "symbol": "IWM",
+      "spot": 266.3299865722656,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history",
+      "retrieved_at": "2026-12-22T21:29:37.721768+00:00",
+      "trend": "15:00 ET spot +0.27% versus Dec. 22 close, below 20-session SMA 268.56, below 50-session SMA 272.62, below 200-session SMA 280.24. Last completed bar opened 14:55 ET and ended 15:00 ET. Intraday data retrieved 2026-12-23T20:00:41.158069+00:00.",
+      "gamma_note": "No verified, timestamped dealer gamma estimate or flip level through the cutoff.",
+      "levels": [
+        {
+          "rationale": "IWM fits a conditional range setup if attempts to leave 264.57\u2013267.44 fail. The prior-session and cutoff extremes sets the boundaries, with the 264 short put below or at support and the 268 short call above or at resistance. Pass if Thursday\u2019s claims release produces a break and holding retest outside the band.",
+          "horizon": "next-session",
+          "short_put": 264,
+          "long_put": 259,
+          "short_call": 268,
+          "long_call": 273,
+          "support": "264.57 observed low",
+          "resistance": "267.44 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 264.57\u2013266.71. last 1 completed session(s) 264.78\u2013267.21. minimum distance 0.25 \u00d7 completed 14-session ATR (4.46).",
+          "upside": "Acceptance above 267.44 breaks the upper corridor and challenges the 268 short call.",
+          "downside": "Acceptance below 264.57 breaks the lower corridor and challenges the 264 short put.",
+          "range": "Repeated rejection at 264.57 and 267.44 preserves the corridor."
+        },
+        {
+          "rationale": "IWM fits a conditional range setup if attempts to leave 255.45\u2013271.90 fail. The five-session range with an atr floor sets the boundaries, with the 255 short put below or at support and the 272 short call above or at resistance. Pass if a broad small-cap move following Thursday\u2019s releases produces a break and holding retest outside the band.",
+          "horizon": "one-week",
+          "short_put": 255,
+          "long_put": 250,
+          "short_call": 272,
+          "long_call": 277,
+          "support": "255.45 observed low",
+          "resistance": "271.90 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 264.57\u2013266.71. last 5 completed session(s) 255.45\u2013268.35. minimum distance 1.25 \u00d7 completed 14-session ATR (4.46).",
+          "upside": "Acceptance above 271.90 breaks the upper corridor and challenges the 272 short call.",
+          "downside": "Acceptance below 255.45 breaks the lower corridor and challenges the 255 short put.",
+          "range": "Repeated rejection at 255.45 and 271.90 preserves the corridor."
+        },
+        {
+          "rationale": "IWM fits a conditional range setup if attempts to leave 255.18\u2013278.25 fail. The completed month range with an atr floor sets the boundaries, with the 255 short put below or at support and the 279 short call above or at resistance. Pass if persistent small-cap leadership or weakness produces a break and holding retest outside the band.",
+          "horizon": "one-month",
+          "short_put": 255,
+          "long_put": 250,
+          "short_call": 279,
+          "long_call": 284,
+          "support": "255.18 ATR projection",
+          "resistance": "278.25 observed high",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 264.57\u2013266.71. last 22 completed session(s) 255.45\u2013278.25. minimum distance 2.5 \u00d7 completed 14-session ATR (4.46). confirmed swing low 255.45 on 2026-12-16. confirmed swing high 278.25 on 2026-12-04.",
+          "upside": "Acceptance above 278.25 breaks the upper corridor and challenges the 279 short call.",
+          "downside": "Acceptance below 255.18 breaks the lower corridor and challenges the 255 short put.",
+          "range": "Repeated rejection at 255.18 and 278.25 preserves the corridor."
+        }
+      ]
+    },
+    {
+      "symbol": "TLT",
+      "spot": 79.75,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history",
+      "retrieved_at": "2026-12-22T21:29:37.903132+00:00",
+      "trend": "15:00 ET spot -0.16% versus Dec. 22 close, below 20-session SMA 80.95, below 50-session SMA 80.82, below 200-session SMA 83.26. Last completed bar opened 14:55 ET and ended 15:00 ET. Intraday data retrieved 2026-12-23T20:00:41.330212+00:00.",
+      "gamma_note": "No verified, timestamped dealer gamma estimate or flip level through the cutoff.",
+      "levels": [
+        {
+          "rationale": "TLT fits a conditional range setup if attempts to leave 79.58\u201380.10 fail. The prior-session and cutoff extremes sets the boundaries, with the 79 short put below or at support and the 81 short call above or at resistance. Pass if a Treasury yield move after Thursday\u2019s releases produces a break and holding retest outside the band.",
+          "horizon": "next-session",
+          "short_put": 79,
+          "long_put": 74,
+          "short_call": 81,
+          "long_call": 86,
+          "support": "79.58 ATR projection",
+          "resistance": "80.10 observed high",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 79.60\u201380.06. last 1 completed session(s) 79.79\u201380.10. minimum distance 0.25 \u00d7 completed 14-session ATR (0.67).",
+          "upside": "Acceptance above 80.10 breaks the upper corridor and challenges the 81 short call.",
+          "downside": "Acceptance below 79.58 breaks the lower corridor and challenges the 79 short put.",
+          "range": "Repeated rejection at 79.58 and 80.10 preserves the corridor."
+        },
+        {
+          "rationale": "TLT fits a conditional range setup if attempts to leave 78.91\u201381.96 fail. The five-session range with an atr floor sets the boundaries, with the 78 short put below or at support and the 82 short call above or at resistance. Pass if a durable yield repricing after Thursday\u2019s releases and the holiday closure produces a break and holding retest outside the band.",
+          "horizon": "one-week",
+          "short_put": 78,
+          "long_put": 73,
+          "short_call": 82,
+          "long_call": 87,
+          "support": "78.91 ATR projection",
+          "resistance": "81.96 observed high",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 79.60\u201380.06. last 5 completed session(s) 79.79\u201381.96. minimum distance 1.25 \u00d7 completed 14-session ATR (0.67).",
+          "upside": "Acceptance above 81.96 breaks the upper corridor and challenges the 82 short call.",
+          "downside": "Acceptance below 78.91 breaks the lower corridor and challenges the 78 short put.",
+          "range": "Repeated rejection at 78.91 and 81.96 preserves the corridor."
+        },
+        {
+          "rationale": "TLT fits a conditional range setup if attempts to leave 78.07\u201382.81 fail. The completed month range with an atr floor sets the boundaries, with the 78 short put below or at support and the 83 short call above or at resistance. Pass if a sustained Treasury trend into January produces a break and holding retest outside the band.",
+          "horizon": "one-month",
+          "short_put": 78,
+          "long_put": 73,
+          "short_call": 83,
+          "long_call": 88,
+          "support": "78.07 ATR projection",
+          "resistance": "82.81 observed high",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 79.60\u201380.06. last 22 completed session(s) 79.62\u201382.81. minimum distance 2.5 \u00d7 completed 14-session ATR (0.67). confirmed swing low 79.62 on 2026-12-03. confirmed swing high 82.81 on 2026-11-25.",
+          "upside": "Acceptance above 82.81 breaks the upper corridor and challenges the 83 short call.",
+          "downside": "Acceptance below 78.07 breaks the lower corridor and challenges the 78 short put.",
+          "range": "Repeated rejection at 78.07 and 82.81 preserves the corridor."
+        }
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "spot": 330.5299987792969,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=1y&interval=1d&events=history",
+      "retrieved_at": "2026-12-22T20:02:33.420328+00:00",
+      "trend": "15:00 ET spot +0.25% versus Dec. 22 close, below 20-session SMA 337.08, below 50-session SMA 353.55, below 200-session SMA 392.03. Last completed bar opened 14:55 ET and ended 15:00 ET. Intraday data retrieved 2026-12-23T20:00:41.477660+00:00.",
+      "gamma_note": "No verified, timestamped dealer gamma estimate or flip level through the cutoff.",
+      "levels": [
+        {
+          "rationale": "GLD fits a conditional range setup if attempts to leave 326.61\u2013332.24 fail. The prior-session and cutoff extremes sets the boundaries, with the 326 short put below or at support and the 333 short call above or at resistance. Pass if a sustained dollar or real-yield move produces a break and holding retest outside the band.",
+          "horizon": "next-session",
+          "short_put": 326,
+          "long_put": 321,
+          "short_call": 333,
+          "long_call": 338,
+          "support": "326.61 observed low",
+          "resistance": "332.24 ATR projection",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 326.61\u2013330.66. last 1 completed session(s) 328.35\u2013331.67. minimum distance 0.25 \u00d7 completed 14-session ATR (6.83).",
+          "upside": "Acceptance above 332.24 breaks the upper corridor and challenges the 333 short call.",
+          "downside": "Acceptance below 326.61 breaks the lower corridor and challenges the 326 short put.",
+          "range": "Repeated rejection at 326.61 and 332.24 preserves the corridor."
+        },
+        {
+          "rationale": "GLD fits a conditional range setup if attempts to leave 321.99\u2013340.54 fail. The five-session range with an atr floor sets the boundaries, with the 321 short put below or at support and the 341 short call above or at resistance. Pass if a post-data move that persists through the shortened week produces a break and holding retest outside the band.",
+          "horizon": "one-week",
+          "short_put": 321,
+          "long_put": 316,
+          "short_call": 341,
+          "long_call": 346,
+          "support": "321.99 ATR projection",
+          "resistance": "340.54 observed high",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 326.61\u2013330.66. last 5 completed session(s) 328.35\u2013340.54. minimum distance 1.25 \u00d7 completed 14-session ATR (6.83).",
+          "upside": "Acceptance above 340.54 breaks the upper corridor and challenges the 341 short call.",
+          "downside": "Acceptance below 321.99 breaks the lower corridor and challenges the 321 short put.",
+          "range": "Repeated rejection at 321.99 and 340.54 preserves the corridor."
+        },
+        {
+          "rationale": "GLD fits a conditional range setup if attempts to leave 313.45\u2013352.91 fail. The completed month range with an atr floor sets the boundaries, with the 313 short put below or at support and the 353 short call above or at resistance. Pass if a durable dollar or real-yield trend into January produces a break and holding retest outside the band.",
+          "horizon": "one-month",
+          "short_put": 313,
+          "long_put": 308,
+          "short_call": 353,
+          "long_call": 358,
+          "support": "313.45 ATR projection",
+          "resistance": "352.91 observed high",
+          "basis": "Dec. 23 cash-session range through 15:00 ET 326.61\u2013330.66. last 22 completed session(s) 313.96\u2013352.91. minimum distance 2.5 \u00d7 completed 14-session ATR (6.83). confirmed swing low 313.96 on 2026-11-25. confirmed swing high 352.91 on 2026-12-09.",
+          "upside": "Acceptance above 352.91 breaks the upper corridor and challenges the 353 short call.",
+          "downside": "Acceptance below 313.45 breaks the lower corridor and challenges the 313 short put.",
+          "range": "Repeated rejection at 313.45 and 352.91 preserves the corridor."
+        }
+      ]
+    }
+  ],
+  "calendar_note": "Thursday, December 24 is the next cash session and closes at 1 p.m. ET. The seven-day window runs December 24\u201330. The one-month window ends nominally January 23, a Saturday, with January 22 the final cash session. NYSE is closed December 25, January 1 and January 18.",
+  "research": "U.S. cash trading was open at the cutoff. The New York Fed calendar lists Christmas Eve initial jobless claims at 8:30 a.m. ET and its core inflation trend indicator at 10 a.m. ET. Watch whether the opening move holds through the abbreviated session.",
+  "methods": "The last completed five-minute cash bar supplies each spot. Completed daily history ends December 22. Four tickers reuse the validated December 22 closing series. GLD\u2019s daily endpoint lagged, so its December 22 regular-session OHLC was aggregated from 78 archived five-minute bars and appended to the prior daily history. Intraday bars are excluded from the 20-, 50- and 200-session averages and the 14-session ATR (simple average of true ranges). Corridors combine the cutoff range with the preceding 1, 5 or 22 completed sessions and an outward ATR floor. A confirmed swing uses two completed daily bars on each side. Short strikes round outward on illustrative grids of five SPX points and one ETF point.",
+  "sources": "[NYSE cash-market calendar](https://www.nyse.com/trade/hours-calendars) \u00b7 [December economic release calendar](https://www.newyorkfed.org/research/calendars/i-dec26).\n\n- [SPX Completed daily history](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history)\n- [SPX Dec. 23 cash-session five-minute bars](https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=5m&events=history)\n- [QQQ Completed daily history](https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history)\n- [QQQ Dec. 23 cash-session five-minute bars](https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=5d&interval=5m&events=history)\n- [IWM Completed daily history](https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history)\n- [IWM Dec. 23 cash-session five-minute bars](https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=5d&interval=5m&events=history)\n- [TLT Completed daily history](https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history)\n- [TLT Dec. 23 cash-session five-minute bars](https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=5d&interval=5m&events=history)\n- [GLD Completed daily history](https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=1y&interval=1d&events=history)\n- [GLD Dec. 23 cash-session five-minute bars](https://query1.finance.yahoo.com/v8/finance/chart/GLD?range=5d&interval=5m&events=history)",
+  "limitations": "Quotes come from a public feed. The pricing inputs exclude all bars ending after 15:00 ET. Qualified gamma, option listings, executable net credits and all-in fees were unavailable."
+}
