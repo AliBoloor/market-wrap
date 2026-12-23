@@ -1,0 +1,210 @@
+[
+  {
+    "symbol": "^DJI",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 49787.2890625,
+      "high": 49907.0390625,
+      "low": 49585.3984375,
+      "close": 49781.23046875,
+      "volume": 491890926.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:39.187008+00:00"
+  },
+  {
+    "symbol": "DX-Y.NYB",
+    "observation": {
+      "timestamp": "2026-12-22T05:00:00+00:00",
+      "open": 106.18199920654297,
+      "high": 106.35099792480469,
+      "low": 106.00299835205078,
+      "close": 106.11699676513672,
+      "volume": 0.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:38.382834+00:00"
+  },
+  {
+    "symbol": "^GSPC",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 7313.68017578125,
+      "high": 7322.5400390625,
+      "low": 7277.35986328125,
+      "close": 7318.06982421875,
+      "volume": null
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:36.023030+00:00"
+  },
+  {
+    "symbol": "IWM",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 266.9599914550781,
+      "high": 267.2149963378906,
+      "low": 264.7799987792969,
+      "close": 265.6199951171875,
+      "volume": 15652260.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:37.721768+00:00"
+  },
+  {
+    "symbol": "^NDX",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 27504.841796875,
+      "high": 27551.22265625,
+      "low": 27290.380859375,
+      "close": 27528.255859375,
+      "volume": 1417188000.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:39.034158+00:00"
+  },
+  {
+    "symbol": "QQQ",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 670.1900024414062,
+      "high": 670.27001953125,
+      "low": 663.3599853515625,
+      "close": 669.1900024414062,
+      "volume": 36998639.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:37.434127+00:00"
+  },
+  {
+    "symbol": "SPY",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 728.9000244140625,
+      "high": 729.0499877929688,
+      "low": 724.5499877929688,
+      "close": 728.5659790039062,
+      "volume": 40170560.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:37.250627+00:00"
+  },
+  {
+    "symbol": "TLT",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 79.97000122070312,
+      "high": 80.0999984741211,
+      "low": 79.79010009765625,
+      "close": 79.87999725341797,
+      "volume": 18649267.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:37.903132+00:00"
+  },
+  {
+    "symbol": "^TNX",
+    "observation": {
+      "timestamp": "2026-12-22T13:20:00+00:00",
+      "open": 5.022000312805176,
+      "high": 5.0279998779296875,
+      "low": 5.002999782562256,
+      "close": 5.011000156402588,
+      "volume": 0.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:38.221419+00:00"
+  },
+  {
+    "symbol": "^VIX",
+    "observation": {
+      "timestamp": "2026-12-22T08:00:00+00:00",
+      "open": 17.5,
+      "high": 18.219999313354492,
+      "low": 17.079999923706055,
+      "close": 17.360000610351562,
+      "volume": 0.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:38.066814+00:00"
+  },
+  {
+    "symbol": "^VIX3M",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 20.18000030517578,
+      "high": 20.649999618530273,
+      "low": 19.979999542236328,
+      "close": 20.1299991607666,
+      "volume": 0.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX3M?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:39.342563+00:00"
+  },
+  {
+    "symbol": "XLE",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 61.470001220703125,
+      "high": 61.76499938964844,
+      "low": 61.13249969482422,
+      "close": 61.45000076293945,
+      "volume": 32926567.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:36.892206+00:00"
+  },
+  {
+    "symbol": "XLF",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 55.220001220703125,
+      "high": 55.290000915527344,
+      "low": 54.98500061035156,
+      "close": 55.25,
+      "volume": 24828674.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:36.687115+00:00"
+  },
+  {
+    "symbol": "XLI",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 165.9499969482422,
+      "high": 166.5449981689453,
+      "low": 165.6199951171875,
+      "close": 166.44000244140625,
+      "volume": 5743064.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:37.080777+00:00"
+  },
+  {
+    "symbol": "XLK",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 164.99000549316406,
+      "high": 165.02000427246094,
+      "low": 163.1649932861328,
+      "close": 164.74000549316406,
+      "volume": 11129556.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:36.510760+00:00"
+  },
+  {
+    "symbol": "XLV",
+    "observation": {
+      "timestamp": "2026-12-22T14:30:00+00:00",
+      "open": 179.97999572753906,
+      "high": 180.8800048828125,
+      "low": 178.3300018310547,
+      "close": 178.5399932861328,
+      "volume": 8665196.0
+    },
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=2y&interval=1d&events=history",
+    "retrieved_at": "2026-12-22T21:29:36.325371+00:00"
+  }
+]

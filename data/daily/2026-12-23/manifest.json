@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-23",
+  "report_type": "Daily Market Wrap",
+  "report_family": "daily",
+  "generated_at": "2026-12-23T21:27:31.052340+00:00",
+  "market_data_as_of": "2026-12-23T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "source-0",
+      "title": "AP closing recap",
+      "url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+      "publisher": "Associated Press",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "AP closing recap"
+      ]
+    },
+    {
+      "source_id": "source-1",
+      "title": "AP inflation and growth recap",
+      "url": "https://apnews.com/article/0024a851f47057354a90936febbffbc7",
+      "publisher": "Associated Press",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "AP inflation and growth recap"
+      ]
+    },
+    {
+      "source_id": "source-2",
+      "title": "Saxo December 18 options brief",
+      "url": "https://campaigns.home.saxo/en-gb/content/articles/options/index-leaps-protection-gets-cheaper---options-brief---18-december-2026-18122026",
+      "publisher": "Saxo",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "Saxo December 18 options brief"
+      ]
+    },
+    {
+      "source_id": "source-3",
+      "title": "NYSE hours and holidays",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "NYSE hours and holidays"
+      ]
+    },
+    {
+      "source_id": "source-4",
+      "title": "December economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+      "publisher": "New York Fed",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "December economic calendar"
+      ]
+    },
+    {
+      "source_id": "source-5",
+      "title": "Official Treasury par-yield CSV",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "publisher": "U.S. Treasury",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "Official Treasury par-yield CSV"
+      ]
+    },
+    {
+      "source_id": "source-6",
+      "title": "Treasury auction calendar",
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+      "publisher": "U.S. Treasury",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "Treasury auction calendar"
+      ]
+    },
+    {
+      "source_id": "source-7",
+      "title": "Cboe SPX specifications",
+      "url": "https://www.cboe.com/en/tradable-products/sp-500/spx-options/spx-specifications/",
+      "publisher": "Cboe",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "Cboe SPX specifications"
+      ]
+    },
+    {
+      "source_id": "source-8",
+      "title": "Cboe December expiration calendar",
+      "url": "https://res-certification.cboe.com/resources/options/Cboe2026OPTIONSCalendar.pdf#page=1",
+      "publisher": "Cboe",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "Cboe December expiration calendar"
+      ]
+    },
+    {
+      "source_id": "source-9",
+      "title": "November personal income and outlays",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf#page=1",
+      "publisher": "BEA",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "November personal income and outlays"
+      ]
+    },
+    {
+      "source_id": "source-10",
+      "title": "BEA release schedule",
+      "url": "https://www.bea.gov/news/schedule/full",
+      "publisher": "BEA",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "BEA release schedule"
+      ]
+    },
+    {
+      "source_id": "source-11",
+      "title": "Schwab December 23 market commentary",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open?msockid=38c0f38b3ca367f6201be4683d816635",
+      "publisher": "Charles Schwab",
+      "accessed_at": "2026-12-23T21:27:31.052340+00:00",
+      "supports": [
+        "Schwab December 23 market commentary"
+      ]
+    },
+    {
+      "source_id": "source-12",
+      "title": "BTC-USD daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:36.174914+00:00",
+      "supports": [
+        "BTC-USD daily bars"
+      ]
+    },
+    {
+      "source_id": "source-13",
+      "title": "CL=F daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:35.999641+00:00",
+      "supports": [
+        "CL=F daily bars"
+      ]
+    },
+    {
+      "source_id": "source-14",
+      "title": "^DJI daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:36.483242+00:00",
+      "supports": [
+        "^DJI daily bars"
+      ]
+    },
+    {
+      "source_id": "source-15",
+      "title": "DX-Y.NYB daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:35.689507+00:00",
+      "supports": [
+        "DX-Y.NYB daily bars"
+      ]
+    },
+    {
+      "source_id": "source-16",
+      "title": "GC=F daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:35.841532+00:00",
+      "supports": [
+        "GC=F daily bars"
+      ]
+    },
+    {
+      "source_id": "source-17",
+      "title": "^GSPC daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:33.527099+00:00",
+      "supports": [
+        "^GSPC daily bars"
+      ]
+    },
+    {
+      "source_id": "source-18",
+      "title": "IWM daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:35.000383+00:00",
+      "supports": [
+        "IWM daily bars"
+      ]
+    },
+    {
+      "source_id": "source-19",
+      "title": "^NDX daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:36.328971+00:00",
+      "supports": [
+        "^NDX daily bars"
+      ]
+    },
+    {
+      "source_id": "source-20",
+      "title": "QQQ daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:34.809830+00:00",
+      "supports": [
+        "QQQ daily bars"
+      ]
+    },
+    {
+      "source_id": "source-21",
+      "title": "SPY daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:34.627409+00:00",
+      "supports": [
+        "SPY daily bars"
+      ]
+    },
+    {
+      "source_id": "source-22",
+      "title": "TLT daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:35.195194+00:00",
+      "supports": [
+        "TLT daily bars"
+      ]
+    },
+    {
+      "source_id": "source-23",
+      "title": "^TNX daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:35.521860+00:00",
+      "supports": [
+        "^TNX daily bars"
+      ]
+    },
+    {
+      "source_id": "source-24",
+      "title": "^VIX daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:35.356216+00:00",
+      "supports": [
+        "^VIX daily bars"
+      ]
+    },
+    {
+      "source_id": "source-25",
+      "title": "^VIX3M daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX3M?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:36.647567+00:00",
+      "supports": [
+        "^VIX3M daily bars"
+      ]
+    },
+    {
+      "source_id": "source-26",
+      "title": "XLE daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:34.269551+00:00",
+      "supports": [
+        "XLE daily bars"
+      ]
+    },
+    {
+      "source_id": "source-27",
+      "title": "XLF daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:34.086563+00:00",
+      "supports": [
+        "XLF daily bars"
+      ]
+    },
+    {
+      "source_id": "source-28",
+      "title": "XLI daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:34.443853+00:00",
+      "supports": [
+        "XLI daily bars"
+      ]
+    },
+    {
+      "source_id": "source-29",
+      "title": "XLK daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:33.890025+00:00",
+      "supports": [
+        "XLK daily bars"
+      ]
+    },
+    {
+      "source_id": "source-30",
+      "title": "XLV daily bars",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-23T21:26:33.715785+00:00",
+      "supports": [
+        "XLV daily bars"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/daily/2026-12-23/series/BTC-USD.json",
+    "data/daily/2026-12-23/series/CL_F.json",
+    "data/daily/2026-12-23/series/DJI.json",
+    "data/daily/2026-12-23/series/DX-Y.NYB.json",
+    "data/daily/2026-12-23/series/GC_F.json",
+    "data/daily/2026-12-23/series/GSPC.json",
+    "data/daily/2026-12-23/series/IWM.json",
+    "data/daily/2026-12-23/series/NDX.json",
+    "data/daily/2026-12-23/series/QQQ.json",
+    "data/daily/2026-12-23/series/SPY.json",
+    "data/daily/2026-12-23/series/TLT.json",
+    "data/daily/2026-12-23/series/TNX.json",
+    "data/daily/2026-12-23/series/VIX.json",
+    "data/daily/2026-12-23/series/VIX3M.json",
+    "data/daily/2026-12-23/series/XLE.json",
+    "data/daily/2026-12-23/series/XLF.json",
+    "data/daily/2026-12-23/series/XLI.json",
+    "data/daily/2026-12-23/series/XLK.json",
+    "data/daily/2026-12-23/series/XLV.json",
+    "data/daily/2026-12-23/treasury-evidence.json",
+    "data/daily/2026-12-23/technical-provenance.json"
+  ],
+  "chart_files": [
+    "public/charts/daily/2026-12-23/GSPC.png",
+    "public/charts/daily/2026-12-23/QQQ.png",
+    "public/charts/daily/2026-12-23/IWM.png",
+    "public/charts/daily/2026-12-23/SPY-vs-TLT.png"
+  ],
+  "warnings": [
+    "Cash equity bars matched the completed session. Cross-asset provider cutoffs differ.",
+    "Exchange-wide breadth and Wednesday closing skew unverified."
+  ]
+}
