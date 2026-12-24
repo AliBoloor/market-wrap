@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-24",
+  "report_type": "Weekly Market Wrap",
+  "generated_at": "2026-12-24T21:07:02Z",
+  "market_data_as_of": "2026-12-24T21:03:15.415750+00:00",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "ap-index",
+      "title": "AP Christmas Eve index closes",
+      "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "publisher": "Associated Press",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "U.S. index closes and weekly checks"
+      ]
+    },
+    {
+      "source_id": "ap-wednesday",
+      "title": "AP Wednesday closes",
+      "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+      "publisher": "Associated Press",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Wednesday equity market context"
+      ]
+    },
+    {
+      "source_id": "ap-christmas-eve",
+      "title": "AP Christmas Eve recap",
+      "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+      "publisher": "Associated Press",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Trade-truce attribution and market context"
+      ]
+    },
+    {
+      "source_id": "reuters-christmas-eve",
+      "title": "Reuters closing report",
+      "url": "https://new.streetinsider.com/Reuters/Wall%2BStreet%2Bends%2Bhigher%2Bon%2BChristmas%2BEve%2Bon%2Btrade%2Boptimism%2C%2Bmegacap%2Bgains/27514280.html",
+      "publisher": "Reuters via StreetInsider",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Christmas Eve attribution and trading volume"
+      ]
+    },
+    {
+      "source_id": "yahoo-chart",
+      "title": "Yahoo Finance chart data",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-24T21:03:09.622527+00:00",
+      "supports": [
+        "Saved market histories, returns, technicals, realized volatility and chart inputs"
+      ]
+    },
+    {
+      "source_id": "treasury-curve",
+      "title": "Treasury par-yield CSV",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "publisher": "U.S. Treasury",
+      "accessed_at": "2026-12-24T21:03:58.023030+00:00",
+      "supports": [
+        "December 18 and 24 par yields, units and curve calculation"
+      ]
+    },
+    {
+      "source_id": "sifma-holiday",
+      "title": "SIFMA holiday schedule",
+      "url": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule",
+      "publisher": "SIFMA",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Fixed-income holiday recommendations"
+      ]
+    },
+    {
+      "source_id": "lse-calendar",
+      "title": "London Stock Exchange calendar",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "publisher": "London Stock Exchange",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "London Christmas Eve and Boxing Day hours"
+      ]
+    },
+    {
+      "source_id": "boj-decision",
+      "title": "BOJ rate decision",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "publisher": "Bank of Japan",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "December rate guideline and its effective date"
+      ]
+    },
+    {
+      "source_id": "ecb-decision",
+      "title": "ECB decision",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html?date=20261217",
+      "publisher": "European Central Bank",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "December deposit-rate increase and its effective date"
+      ]
+    },
+    {
+      "source_id": "boj-calendar",
+      "title": "BOJ release schedule",
+      "url": "https://www.boj.or.jp/en/about/calendar",
+      "publisher": "Bank of Japan",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Summary of opinions release time"
+      ]
+    },
+    {
+      "source_id": "bea-pce",
+      "title": "BEA November income and outlays",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "November real spending and PCE inflation"
+      ]
+    },
+    {
+      "source_id": "bea-gdp",
+      "title": "BEA third-quarter GDP and profits",
+      "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "publisher": "U.S. Bureau of Economic Analysis",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Third-quarter GDP and revised corporate profits"
+      ]
+    },
+    {
+      "source_id": "fomc-statement",
+      "title": "December FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve Board",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "December policy-rate range"
+      ]
+    },
+    {
+      "source_id": "paychex-results",
+      "title": "Paychex fiscal Q2 release",
+      "url": "https://investor.paychex.com/sec-filings/all-sec-filings/content/0000723531-26-000011/payx-ex99_1.htm",
+      "publisher": "Paychex",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Fiscal second-quarter results"
+      ]
+    },
+    {
+      "source_id": "kb-home-results",
+      "title": "KB Home fiscal Q4 release",
+      "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-REPORTS-2026-FOURTH-QUARTER-AND-FULL-YEAR-RESULTS/default.aspx",
+      "publisher": "KB Home",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Fiscal fourth-quarter and full-year results"
+      ]
+    },
+    {
+      "source_id": "cboe-digest",
+      "title": "Cboe volatility digest",
+      "url": "https://www.cboe.com/insights/posts/week-of-12-14-2026-equity-volatility-calm-as-investors-monetize-hedges",
+      "publisher": "Cboe Global Markets",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "December 14 skew and hedge context"
+      ]
+    },
+    {
+      "source_id": "nyse-hours",
+      "title": "NYSE hours",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "New York Stock Exchange",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Final cash close, December 28 reopening and New Year holiday"
+      ]
+    },
+    {
+      "source_id": "nasdaq-hours",
+      "title": "Nasdaq schedule",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule",
+      "publisher": "Nasdaq",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Holiday closure and regular cash hours"
+      ]
+    },
+    {
+      "source_id": "dallas-fed",
+      "title": "Dallas Fed release dates",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/",
+      "publisher": "Federal Reserve Bank of Dallas",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "December manufacturing survey release time"
+      ]
+    },
+    {
+      "source_id": "treasury-auctions",
+      "title": "Treasury tentative auctions",
+      "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
+      "publisher": "U.S. Treasury",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Bill and coupon auctions and settlements"
+      ]
+    },
+    {
+      "source_id": "fed-december-calendar",
+      "title": "Fed December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "publisher": "Federal Reserve Board",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Minutes, releases and speaker calendar"
+      ]
+    },
+    {
+      "source_id": "cboe-spx",
+      "title": "Cboe SPX specifications",
+      "url": "https://www.cboe.com/en/tradable-products/sp-500/spx-options/spx-specifications/",
+      "publisher": "Cboe Global Markets",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Contract exercise and settlement"
+      ]
+    },
+    {
+      "source_id": "ny-fed-calendar",
+      "title": "New York Fed economic calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26",
+      "publisher": "Federal Reserve Bank of New York",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "December release dates and times"
+      ]
+    },
+    {
+      "source_id": "fomc-calendar",
+      "title": "FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "publisher": "Federal Reserve Board",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Policy-meeting schedule"
+      ]
+    },
+    {
+      "source_id": "earnings-calendar",
+      "title": "Earnings calendar reviewed",
+      "url": "https://www.alfafinderusa.com/market/earnings-calendar/",
+      "publisher": "ALFAFINDER USA",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Scope of dated earnings-calendar review"
+      ]
+    },
+    {
+      "source_id": "ap-ceasefire",
+      "title": "AP ceasefire reporting",
+      "url": "https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482",
+      "publisher": "Associated Press",
+      "accessed_at": "2026-12-24T21:07:02Z",
+      "supports": [
+        "Reported ceasefire windows and implementation uncertainty"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/weekly/2026-12-24/series/BTC-USD.json",
+    "data/weekly/2026-12-24/series/CL_F.json",
+    "data/weekly/2026-12-24/series/DJI.json",
+    "data/weekly/2026-12-24/series/DX-Y.NYB.json",
+    "data/weekly/2026-12-24/series/EEM.json",
+    "data/weekly/2026-12-24/series/EWJ.json",
+    "data/weekly/2026-12-24/series/GC_F.json",
+    "data/weekly/2026-12-24/series/GSPC.json",
+    "data/weekly/2026-12-24/series/IWM.json",
+    "data/weekly/2026-12-24/series/IXIC.json",
+    "data/weekly/2026-12-24/series/JNK.json",
+    "data/weekly/2026-12-24/series/LQD.json",
+    "data/weekly/2026-12-24/series/MCHI.json",
+    "data/weekly/2026-12-24/series/QQQ.json",
+    "data/weekly/2026-12-24/series/RUT.json",
+    "data/weekly/2026-12-24/series/SPY.json",
+    "data/weekly/2026-12-24/series/TLT.json",
+    "data/weekly/2026-12-24/series/TNX.json",
+    "data/weekly/2026-12-24/series/VGK.json",
+    "data/weekly/2026-12-24/series/VIX.json",
+    "data/weekly/2026-12-24/series/VIX3M.json",
+    "data/weekly/2026-12-24/series/VTV.json",
+    "data/weekly/2026-12-24/series/VUG.json",
+    "data/weekly/2026-12-24/series/XLB.json",
+    "data/weekly/2026-12-24/series/XLC.json",
+    "data/weekly/2026-12-24/series/XLE.json",
+    "data/weekly/2026-12-24/series/XLF.json",
+    "data/weekly/2026-12-24/series/XLI.json",
+    "data/weekly/2026-12-24/series/XLK.json",
+    "data/weekly/2026-12-24/series/XLP.json",
+    "data/weekly/2026-12-24/series/XLRE.json",
+    "data/weekly/2026-12-24/series/XLU.json",
+    "data/weekly/2026-12-24/series/XLV.json",
+    "data/weekly/2026-12-24/series/XLY.json"
+  ],
+  "chart_files": [
+    "public/charts/weekly/2026-12-24/GSPC.png",
+    "public/charts/weekly/2026-12-24/QQQ.png",
+    "public/charts/weekly/2026-12-24/IWM.png",
+    "public/charts/weekly/2026-12-24/SPY-vs-TLT.png"
+  ],
+  "warnings": [
+    "Weekly returns use unadjusted close-to-close prices from the current retrieval, December 18 to December 24, excluding distributions. Prior-issue values can differ after provider revisions or contract rolls.",
+    "SPX is the cash index. ETF, futures, currency, Treasury, VIX and spot Bitcoin evidence use distinct units and cutoffs.",
+    "December 24 U.S. equities closed at 13:00 ET. Provider daily history timestamps can identify the start of a bar. Bitcoin is a partial daily snapshot and non-equity cutoffs vary.",
+    "Treasury indicative par yields come from the official December 18 and 24 CSV rows. Weekly curve changes use two- and ten-year yield differences in basis points.",
+    "Regional ETF returns include currency and U.S. trading-hours effects. JNK and LQD are bond ETF prices rather than option-adjusted spreads.",
+    "Technical and chart inputs use saved daily observations. SMAs use 20, 50 and 200 closes. Realized volatility is 20 daily log returns, sample standard deviation, annualized at 252 sessions.",
+    "Exchange-wide weekly advance/decline counts, closing SPX skew and chain, and qualified dealer-gamma data were unavailable.",
+    "Next-week earnings coverage is limited to dates verified from the reviewed calendars."
+  ],
+  "report_family": "weekly"
+}
