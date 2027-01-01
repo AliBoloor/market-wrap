@@ -1,0 +1,636 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-31",
+  "report_type": "Monthly Market Wrap",
+  "generated_at": "2027-01-01T16:23:14.656966+00:00",
+  "market_data_as_of": "2026-12-31T21:15:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "s01",
+      "title": "Nasdaq closing recap",
+      "url": "https://www.nasdaq.com/articles/us-stocks-finish-2026-four-day-losing-streak-post-strong-yearly-gains",
+      "publisher": "Nasdaq",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Nasdaq closing recap"
+      ]
+    },
+    {
+      "source_id": "s02",
+      "title": "Treasury December curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=0&type=daily_treasury_yield_curve",
+      "publisher": "U.S. Treasury",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Treasury December curve"
+      ]
+    },
+    {
+      "source_id": "s03",
+      "title": "BEA Q3 estimate",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf",
+      "publisher": "BEA",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BEA Q3 estimate"
+      ]
+    },
+    {
+      "source_id": "s04",
+      "title": "BEA November income/outlays",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+      "publisher": "BEA",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BEA November income/outlays"
+      ]
+    },
+    {
+      "source_id": "s05",
+      "title": "November jobs",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "publisher": "BLS",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "November jobs"
+      ]
+    },
+    {
+      "source_id": "s06",
+      "title": "October initial jobs",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+      "publisher": "BLS",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "October initial jobs"
+      ]
+    },
+    {
+      "source_id": "s07",
+      "title": "November CPI",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "publisher": "BLS",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "November CPI"
+      ]
+    },
+    {
+      "source_id": "s08",
+      "title": "NAR December 9 release",
+      "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "publisher": "NAR",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "NAR December 9 release"
+      ]
+    },
+    {
+      "source_id": "s09",
+      "title": "ISM November manufacturing",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+      "publisher": "ISM",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "ISM November manufacturing"
+      ]
+    },
+    {
+      "source_id": "s10",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "FOMC statement"
+      ]
+    },
+    {
+      "source_id": "s11",
+      "title": "December projections",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "December projections"
+      ]
+    },
+    {
+      "source_id": "s12",
+      "title": "December 30 minutes",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "December 30 minutes"
+      ]
+    },
+    {
+      "source_id": "s13",
+      "title": "Implementation note",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Implementation note"
+      ]
+    },
+    {
+      "source_id": "s14",
+      "title": "Treasury November curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve",
+      "publisher": "U.S. Treasury",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Treasury November curve"
+      ]
+    },
+    {
+      "source_id": "s15",
+      "title": "Treasury financing estimates",
+      "url": "https://home.treasury.gov/news/press-releases/sb0675/",
+      "publisher": "U.S. Treasury",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Treasury financing estimates"
+      ]
+    },
+    {
+      "source_id": "s16",
+      "title": "ICE high yield OAS via FRED",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "publisher": "ICE Data Indices via FRED",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "ICE high yield OAS via FRED"
+      ]
+    },
+    {
+      "source_id": "s17",
+      "title": "FactSet December 18",
+      "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf",
+      "publisher": "FactSet",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "FactSet December 18"
+      ]
+    },
+    {
+      "source_id": "s18",
+      "title": "FactSet Q4 revisions",
+      "url": "https://insight.factset.com/analysts-continue-to-increase-eps-estimates-for-sp-500-companies-for-q4",
+      "publisher": "FactSet",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "FactSet Q4 revisions"
+      ]
+    },
+    {
+      "source_id": "s19",
+      "title": "^GSPC",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/history/?ltr=1",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "^GSPC"
+      ]
+    },
+    {
+      "source_id": "s20",
+      "title": "SPY",
+      "url": "https://finance.yahoo.com/quote/SPY/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "SPY"
+      ]
+    },
+    {
+      "source_id": "s21",
+      "title": "QQQ",
+      "url": "https://finance.yahoo.com/quote/QQQ/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "QQQ"
+      ]
+    },
+    {
+      "source_id": "s22",
+      "title": "IWM",
+      "url": "https://finance.yahoo.com/quote/IWM/history/?p=IWM",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "IWM"
+      ]
+    },
+    {
+      "source_id": "s23",
+      "title": "TLT",
+      "url": "https://nz.finance.yahoo.com/quote/TLT/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "TLT"
+      ]
+    },
+    {
+      "source_id": "s24",
+      "title": "XLV",
+      "url": "https://stockanalysis.com/etf/xlv/history/",
+      "publisher": "Stock Analysis",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "XLV"
+      ]
+    },
+    {
+      "source_id": "s25",
+      "title": "XLK",
+      "url": "https://finance.yahoo.com/quote/XLK/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "XLK"
+      ]
+    },
+    {
+      "source_id": "s26",
+      "title": "XLF",
+      "url": "https://finance.yahoo.com/quote/XLF/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "XLF"
+      ]
+    },
+    {
+      "source_id": "s27",
+      "title": "XLE",
+      "url": "https://finance.yahoo.com/quote/XLE/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "XLE"
+      ]
+    },
+    {
+      "source_id": "s28",
+      "title": "XLI",
+      "url": "https://finance.yahoo.com/quote/XLI/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "XLI"
+      ]
+    },
+    {
+      "source_id": "s29",
+      "title": "VIX daily history",
+      "url": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "VIX daily history"
+      ]
+    },
+    {
+      "source_id": "s30",
+      "title": "BoC December decision",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BoC December decision"
+      ]
+    },
+    {
+      "source_id": "s31",
+      "title": "November gold settlement",
+      "url": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
+      "publisher": "Reuters",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "November gold settlement"
+      ]
+    },
+    {
+      "source_id": "s32",
+      "title": "December gold settlement, Reuters via MarketScreener",
+      "url": "https://in.marketscreener.com/news/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-ce7959d9db81f22d",
+      "publisher": "Reuters via MarketScreener",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "December gold settlement, Reuters via MarketScreener"
+      ]
+    },
+    {
+      "source_id": "s33",
+      "title": "February contract history",
+      "url": "https://finance.yahoo.com/quote/GCG27.CMX/history/",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "February contract history"
+      ]
+    },
+    {
+      "source_id": "s34",
+      "title": "WTI December 31 settlement",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/u-s-oil-rose-41-in-2026-iPfnrwsDZulyYcEDSeQE",
+      "publisher": "Wall Street Journal",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "WTI December 31 settlement"
+      ]
+    },
+    {
+      "source_id": "s35",
+      "title": "EIA crude stocks series",
+      "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
+      "publisher": "EIA",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "EIA crude stocks series"
+      ]
+    },
+    {
+      "source_id": "s36",
+      "title": "CME contract calendar",
+      "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/calendar",
+      "publisher": "CME Group",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "CME contract calendar"
+      ]
+    },
+    {
+      "source_id": "s37",
+      "title": "Nasdaq Composite history",
+      "url": "https://indexes.nasdaqomx.com/Index/History/COMP",
+      "publisher": "Nasdaq Indexes",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Nasdaq Composite history"
+      ]
+    },
+    {
+      "source_id": "s38",
+      "title": "ECB decision",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "publisher": "ECB",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "ECB decision"
+      ]
+    },
+    {
+      "source_id": "s39",
+      "title": "BoJ decision",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "publisher": "Bank of Japan",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BoJ decision"
+      ]
+    },
+    {
+      "source_id": "s40",
+      "title": "China NBS December PMI",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html",
+      "publisher": "China National Bureau of Statistics",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "China NBS December PMI"
+      ]
+    },
+    {
+      "source_id": "s41",
+      "title": "NYSE calendar",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "publisher": "NYSE",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "NYSE calendar"
+      ]
+    },
+    {
+      "source_id": "s42",
+      "title": "ISM calendar",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "publisher": "ISM",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "ISM calendar"
+      ]
+    },
+    {
+      "source_id": "s43",
+      "title": "BLS Jan calendar",
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "publisher": "BLS",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BLS Jan calendar"
+      ]
+    },
+    {
+      "source_id": "s44",
+      "title": "FOMC calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "FOMC calendar"
+      ]
+    },
+    {
+      "source_id": "s45",
+      "title": "BEA calendar",
+      "url": "https://www.bea.gov/news/schedule/next-year",
+      "publisher": "BEA",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BEA calendar"
+      ]
+    },
+    {
+      "source_id": "s46",
+      "title": "BoJ schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "publisher": "Bank of Japan",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BoJ schedule"
+      ]
+    },
+    {
+      "source_id": "s47",
+      "title": "BoC rate schedule",
+      "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BoC rate schedule"
+      ]
+    },
+    {
+      "source_id": "s48",
+      "title": "New York Fed January calendar",
+      "url": "https://www.newyorkfed.org/research/calendars/i-jan27.html",
+      "publisher": "Federal Reserve Bank of New York",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "New York Fed January calendar"
+      ]
+    },
+    {
+      "source_id": "s49",
+      "title": "Cboe contract specifications",
+      "url": "https://www.cboe.com/en/tradable-products/sp-500/spx-options/spx-specifications/",
+      "publisher": "Cboe",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Cboe contract specifications"
+      ]
+    },
+    {
+      "source_id": "s50",
+      "title": "GSPC historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:19.933457+00:00",
+      "supports": [
+        "GSPC historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s51",
+      "title": "SPY historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:20.976772+00:00",
+      "supports": [
+        "SPY historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s52",
+      "title": "QQQ historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:21.159621+00:00",
+      "supports": [
+        "QQQ historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s53",
+      "title": "IWM historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:21.344030+00:00",
+      "supports": [
+        "IWM historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s54",
+      "title": "TLT historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:21.509480+00:00",
+      "supports": [
+        "TLT historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s55",
+      "title": "XLV historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:20.107865+00:00",
+      "supports": [
+        "XLV historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s56",
+      "title": "XLK historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:20.271718+00:00",
+      "supports": [
+        "XLK historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s57",
+      "title": "XLF historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:20.436547+00:00",
+      "supports": [
+        "XLF historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s58",
+      "title": "XLE historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:20.631137+00:00",
+      "supports": [
+        "XLE historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s59",
+      "title": "XLI historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:20.800873+00:00",
+      "supports": [
+        "XLI historical chart archive"
+      ]
+    },
+    {
+      "source_id": "s60",
+      "title": "VIX historical chart archive",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=2y&interval=1d&events=history",
+      "publisher": "Yahoo Finance",
+      "accessed_at": "2026-12-30T21:26:21.657826+00:00",
+      "supports": [
+        "VIX historical chart archive"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/monthly/2026-12-31/failures.json",
+    "data/monthly/2026-12-31/series/GSPC.json",
+    "data/monthly/2026-12-31/series/IWM.json",
+    "data/monthly/2026-12-31/series/QQQ.json",
+    "data/monthly/2026-12-31/series/SPY.json",
+    "data/monthly/2026-12-31/series/TLT.json",
+    "data/monthly/2026-12-31/series/VIX.json",
+    "data/monthly/2026-12-31/series/XLE.json",
+    "data/monthly/2026-12-31/series/XLF.json",
+    "data/monthly/2026-12-31/series/XLI.json",
+    "data/monthly/2026-12-31/series/XLK.json",
+    "data/monthly/2026-12-31/series/XLV.json",
+    "data/monthly/2026-12-31/series/market-provenance.json",
+    "data/monthly/2026-12-31/series/month-end-scorecard.json",
+    "data/monthly/2026-12-31/spx-preparation.md",
+    "data/monthly/2026-12-31/technicals.json"
+  ],
+  "chart_files": [
+    "public/charts/monthly/2026-12-31/GSPC.png"
+  ],
+  "warnings": [
+    "Historical recovery: direct Yahoo JSON rate-limited; exact final public OHLC rows appended to verified frozen Dec 30 archive. Source-specific close times and raw price versus total-return basis labeled.",
+    "No January outcomes used; no synchronized DXY or BTC close. Credit latest Dec 30. Jan 4 unverified catalyst gate retained."
+  ],
+  "report_family": "monthly"
+}

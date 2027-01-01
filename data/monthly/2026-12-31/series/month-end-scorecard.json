@@ -1,0 +1,129 @@
+{
+  "start": "2026-11-30",
+  "end": "2026-12-31",
+  "basis": "raw close price changes, not total returns; VIX percent level change not investment return; close-to-close drawdown including Nov 30 anchor; RV 20 sessions; source bar labels not close times",
+  "rows": [
+    {
+      "symbol": "^GSPC",
+      "start_close": 7344.72998046875,
+      "end_close": 7265.61,
+      "price_change_pct": -1.077234706778163,
+      "close_to_close_drawdown_pct": -6.920353834102732,
+      "realized_vol_20d_pct": 20.588646999867642,
+      "source": "https://finance.yahoo.com/quote/%5EGSPC/history/?ltr=1"
+    },
+    {
+      "symbol": "SPY",
+      "start_close": 732.9199829101562,
+      "end_close": 723.41,
+      "price_change_pct": -1.2975472264237675,
+      "close_to_close_drawdown_pct": -6.846774243490794,
+      "realized_vol_20d_pct": 20.422433090693094,
+      "source": "https://finance.yahoo.com/quote/SPY/history/"
+    },
+    {
+      "symbol": "QQQ",
+      "start_close": 658.1500244140625,
+      "end_close": 662.52,
+      "price_change_pct": 0.6639786407100612,
+      "close_to_close_drawdown_pct": -6.78855416429932,
+      "realized_vol_20d_pct": 27.566576490073313,
+      "source": "https://finance.yahoo.com/quote/QQQ/history/"
+    },
+    {
+      "symbol": "IWM",
+      "start_close": 273.6000061035156,
+      "end_close": 259.94,
+      "price_change_pct": -4.992692177918812,
+      "close_to_close_drawdown_pct": -7.365416401261693,
+      "realized_vol_20d_pct": 18.66202236851264,
+      "source": "https://finance.yahoo.com/quote/IWM/history/?p=IWM"
+    },
+    {
+      "symbol": "TLT",
+      "start_close": 81.51000213623047,
+      "end_close": 77.79,
+      "price_change_pct": -4.5638596966456895,
+      "close_to_close_drawdown_pct": -5.52586414896018,
+      "realized_vol_20d_pct": 10.399558410242102,
+      "source": "https://nz.finance.yahoo.com/quote/TLT/history/"
+    },
+    {
+      "symbol": "XLV",
+      "start_close": 183.3000030517578,
+      "end_close": 179.66,
+      "price_change_pct": -1.9858172346729264,
+      "close_to_close_drawdown_pct": -5.119217414609056,
+      "realized_vol_20d_pct": 13.483805394558813,
+      "source": "https://stockanalysis.com/etf/xlv/history/"
+    },
+    {
+      "symbol": "XLK",
+      "start_close": 161.85000610351562,
+      "end_close": 162.99,
+      "price_change_pct": 0.7043520874230103,
+      "close_to_close_drawdown_pct": -9.031059111028716,
+      "realized_vol_20d_pct": 36.68634278263584,
+      "source": "https://finance.yahoo.com/quote/XLK/history/"
+    },
+    {
+      "symbol": "XLF",
+      "start_close": 56.869998931884766,
+      "end_close": 54.9,
+      "price_change_pct": -3.4640389816857686,
+      "close_to_close_drawdown_pct": -7.690959240682527,
+      "realized_vol_20d_pct": 17.1527816868454,
+      "source": "https://finance.yahoo.com/quote/XLF/history/"
+    },
+    {
+      "symbol": "XLE",
+      "start_close": 62.220001220703125,
+      "end_close": 62.74,
+      "price_change_pct": 0.8357421554081368,
+      "close_to_close_drawdown_pct": -10.496543634886235,
+      "realized_vol_20d_pct": 26.587779540562934,
+      "source": "https://finance.yahoo.com/quote/XLE/history/"
+    },
+    {
+      "symbol": "XLI",
+      "start_close": 166.9499969482422,
+      "end_close": 165.39,
+      "price_change_pct": -0.9344096895825826,
+      "close_to_close_drawdown_pct": -7.608822041873909,
+      "realized_vol_20d_pct": 22.341373530199775,
+      "source": "https://finance.yahoo.com/quote/XLI/history/"
+    },
+    {
+      "symbol": "^VIX",
+      "start_close": 21.959999084472656,
+      "end_close": 17.69,
+      "price_change_pct": -19.444441086028373,
+      "close_to_close_drawdown_pct": -43.4998095559986,
+      "realized_vol_20d_pct": 158.47687134933022,
+      "source": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d"
+    }
+  ],
+  "nasdaq_composite_points": [
+    24479.21,
+    24493.17
+  ],
+  "treasury_CMT_pct": {
+    "2026-11-30": [
+      4.74,
+      4.93
+    ],
+    "2026-12-31": [
+      4.98,
+      5.21
+    ]
+  },
+  "WTI_prompt_contract_settlement_USD_per_barrel": {
+    "2026-11-30_CLF27": 82.4,
+    "2026-12-31_CLG27": 80.87
+  },
+  "credit_HY_OAS_pct_2026-12-30": 3.56,
+  "COMEX_reported_gold_contract_settlement_USD_per_troy_oz": {
+    "2026-11-30_GCZ26": 3637.7,
+    "2026-12-31_GCG27": 3596.7
+  }
+}

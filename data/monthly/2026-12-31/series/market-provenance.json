@@ -1,0 +1,178 @@
+[
+  {
+    "symbol": "GSPC",
+    "archive_path": "data/daily/2026-12-30/series/GSPC.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:19.933457+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/%5EGSPC/history/?ltr=1",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 7314.37,
+      "high": 7322.6,
+      "low": 7217.92,
+      "close": 7265.61
+    },
+    "units": "index points"
+  },
+  {
+    "symbol": "SPY",
+    "archive_path": "data/daily/2026-12-30/series/SPY.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:20.976772+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/SPY/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 728.3,
+      "high": 729.18,
+      "low": 718.71,
+      "close": 723.41
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "QQQ",
+    "archive_path": "data/daily/2026-12-30/series/QQQ.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:21.159621+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/QQQ/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 668.32,
+      "high": 669.53,
+      "low": 656.97,
+      "close": 662.52
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "IWM",
+    "archive_path": "data/daily/2026-12-30/series/IWM.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:21.344030+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/IWM/history/?p=IWM",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 261.7,
+      "high": 262.24,
+      "low": 258.08,
+      "close": 259.94
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "TLT",
+    "archive_path": "data/daily/2026-12-30/series/TLT.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:21.509480+00:00",
+    "final_row_source_url": "https://nz.finance.yahoo.com/quote/TLT/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 78.27,
+      "high": 78.39,
+      "low": 77.79,
+      "close": 77.79
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "XLV",
+    "archive_path": "data/daily/2026-12-30/series/XLV.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:20.107865+00:00",
+    "final_row_source_url": "https://stockanalysis.com/etf/xlv/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 180.24,
+      "high": 180.59,
+      "low": 178.94,
+      "close": 179.66
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "XLK",
+    "archive_path": "data/daily/2026-12-30/series/XLK.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:20.271718+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/XLK/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 164.72,
+      "high": 165.29,
+      "low": 161.72,
+      "close": 162.99
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "XLF",
+    "archive_path": "data/daily/2026-12-30/series/XLF.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:20.436547+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/XLF/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 55.34,
+      "high": 55.41,
+      "low": 54.7,
+      "close": 54.9
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "XLE",
+    "archive_path": "data/daily/2026-12-30/series/XLE.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:20.631137+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/XLE/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 63.32,
+      "high": 63.4,
+      "low": 62.49,
+      "close": 62.74
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "XLI",
+    "archive_path": "data/daily/2026-12-30/series/XLI.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:20.800873+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/XLI/history/",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 167.15,
+      "high": 167.36,
+      "low": 164.49,
+      "close": 165.39
+    },
+    "units": "USD/share"
+  },
+  {
+    "symbol": "VIX",
+    "archive_path": "data/daily/2026-12-30/series/VIX.json",
+    "archive_source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=2y&interval=1d&events=history",
+    "archive_retrieved_at": "2026-12-30T21:26:21.657826+00:00",
+    "final_row_source_url": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d",
+    "final_row_retrieved_at": "2027-01-01T16:18:56.414814+00:00",
+    "final_row": {
+      "date": "2026-12-31",
+      "open": 17.62,
+      "high": 19.47,
+      "low": 17.36,
+      "close": 17.69
+    },
+    "units": "index points"
+  }
+]

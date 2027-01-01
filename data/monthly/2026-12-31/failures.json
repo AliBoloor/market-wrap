@@ -1,0 +1,21 @@
+{
+  "trading_date": "2026-12-31",
+  "failures": [
+    {
+      "source": "Yahoo chart API",
+      "reason": "HTTP 429; use frozen December 30 raw daily archive and verified final Dec 31 public OHLC rows; no synthetic proxy."
+    },
+    {
+      "symbol": "BTC-USD",
+      "reason": "No synchronized as-of close verified; omitted."
+    },
+    {
+      "symbol": "DXY",
+      "reason": "No verified cash-close-aligned quote; omitted numeric close."
+    },
+    {
+      "symbol": "HY OAS",
+      "reason": "Dec 30 latest confirmed, not Dec 31."
+    }
+  ]
+}

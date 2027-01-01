@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "trading_date": "2026-12-31",
+  "report_type": "Canadian Economy",
+  "generated_at": "2027-01-01T16:23:14.656966+00:00",
+  "market_data_as_of": "2026-12-31T21:00:00Z",
+  "state": "validated",
+  "sources": [
+    {
+      "source_id": "s01",
+      "title": "Q3 expenditure accounts",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Q3 expenditure accounts"
+      ]
+    },
+    {
+      "source_id": "s02",
+      "title": "October industry GDP and November advance",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "October industry GDP and November advance"
+      ]
+    },
+    {
+      "source_id": "s03",
+      "title": "Retail sales",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Retail sales"
+      ]
+    },
+    {
+      "source_id": "s04",
+      "title": "Q3 productivity",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261203/dq261203b-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Q3 productivity"
+      ]
+    },
+    {
+      "source_id": "s05",
+      "title": "November LFS",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "November LFS"
+      ]
+    },
+    {
+      "source_id": "s06",
+      "title": "Population estimates, Dec 16",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Population estimates, Dec 16"
+      ]
+    },
+    {
+      "source_id": "s07",
+      "title": "CREA December release",
+      "url": "https://creastats.crea.ca/en-ca/",
+      "publisher": "CREA",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "CREA December release"
+      ]
+    },
+    {
+      "source_id": "s08",
+      "title": "Q3 balance sheets",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261211/dq261211a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Q3 balance sheets"
+      ]
+    },
+    {
+      "source_id": "s09",
+      "title": "Debt ratios table",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?geocode=A000011124&pid=3810023801",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Debt ratios table"
+      ]
+    },
+    {
+      "source_id": "s10",
+      "title": "BoC mortgage renewal analysis",
+      "url": "https://www.bankofcanada.ca/2026/11/staff-analytical-paper-2026-58/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BoC mortgage renewal analysis"
+      ]
+    },
+    {
+      "source_id": "s11",
+      "title": "November CPI",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "November CPI"
+      ]
+    },
+    {
+      "source_id": "s12",
+      "title": "BoC core dashboard",
+      "url": "https://www.bankofcanada.ca/rates/indicators/inflation-dashboard/core-inflation/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BoC core dashboard"
+      ]
+    },
+    {
+      "source_id": "s13",
+      "title": "BoC CPI data",
+      "url": "https://www.bankofcanada.ca/stats/cpi",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "BoC CPI data"
+      ]
+    },
+    {
+      "source_id": "s14",
+      "title": "December 9 policy",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "December 9 policy"
+      ]
+    },
+    {
+      "source_id": "s15",
+      "title": "Governor's opening statement",
+      "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Governor's opening statement"
+      ]
+    },
+    {
+      "source_id": "s16",
+      "title": "December 23 deliberations",
+      "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "December 23 deliberations"
+      ]
+    },
+    {
+      "source_id": "s17",
+      "title": "Finance Canada baseline",
+      "url": "https://www.budget.canada.ca/2026/report-rapport/anx1-en.html",
+      "publisher": "Finance Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Finance Canada baseline"
+      ]
+    },
+    {
+      "source_id": "s18",
+      "title": "PBO assessment",
+      "url": "https://www.pbo-dpb.ca/en/publications/NT-2627-016-S--pbo-assessment-budget-2026-fiscal-anchors-fiscal-sustainability--evaluation-budget-2026-bdpb-cibles-budgetaires-viabilite-financiere",
+      "publisher": "PBO",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "PBO assessment"
+      ]
+    },
+    {
+      "source_id": "s19",
+      "title": "Trade release",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208a-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Trade release"
+      ]
+    },
+    {
+      "source_id": "s20",
+      "title": "Manufacturing flash",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261222/dq261222e-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Manufacturing flash"
+      ]
+    },
+    {
+      "source_id": "s21",
+      "title": "StatCan advance methods",
+      "url": "https://www150.statcan.gc.ca/n1/pub/19-20-0001/192000012026003-eng.htm",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "StatCan advance methods"
+      ]
+    },
+    {
+      "source_id": "s22",
+      "title": "RBC provincial outlook",
+      "url": "https://www.rbc.com/en/economics/canadian-analysis/featured-analysis/quarterly-canadian-outlook/manageable-headwinds-as-tailwinds-build/",
+      "publisher": "RBC Economics",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "RBC provincial outlook"
+      ]
+    },
+    {
+      "source_id": "s23",
+      "title": "TMX Composite",
+      "url": "https://money.tmx.com/en/quote/%5ETSX",
+      "publisher": "TMX",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "TMX Composite"
+      ]
+    },
+    {
+      "source_id": "s24",
+      "title": "TMX calendar",
+      "url": "https://www.tsx.com/en/news/?id=1201&year=2026",
+      "publisher": "TMX",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "TMX calendar"
+      ]
+    },
+    {
+      "source_id": "s25",
+      "title": "Daily USD/CAD data",
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-11-30&end_date=2026-12-31",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Daily USD/CAD data"
+      ]
+    },
+    {
+      "source_id": "s26",
+      "title": "FX methodology",
+      "url": "https://www.bankofcanada.ca/rates/exchange/background-information-on-foreign-exchange-rates/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "FX methodology"
+      ]
+    },
+    {
+      "source_id": "s27",
+      "title": "GoC 2y",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?start_date=2026-11-30&end_date=2026-12-31",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "GoC 2y"
+      ]
+    },
+    {
+      "source_id": "s28",
+      "title": "GoC 10y",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json?start_date=2026-11-30&end_date=2026-12-31",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "GoC 10y"
+      ]
+    },
+    {
+      "source_id": "s29",
+      "title": "WTI close",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/u-s-oil-rose-41-in-2026-iPfnrwsDZulyYcEDSeQE",
+      "publisher": "Wall Street Journal",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "WTI close"
+      ]
+    },
+    {
+      "source_id": "s30",
+      "title": "CME calendar",
+      "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/calendar",
+      "publisher": "CME Group",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "CME calendar"
+      ]
+    },
+    {
+      "source_id": "s31",
+      "title": "FOMC",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "publisher": "Federal Reserve",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "FOMC"
+      ]
+    },
+    {
+      "source_id": "s32",
+      "title": "U.S. GDP",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf",
+      "publisher": "BEA",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "U.S. GDP"
+      ]
+    },
+    {
+      "source_id": "s33",
+      "title": "China PMI",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html",
+      "publisher": "China National Bureau of Statistics",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "China PMI"
+      ]
+    },
+    {
+      "source_id": "s34",
+      "title": "ECB",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "publisher": "ECB",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "ECB"
+      ]
+    },
+    {
+      "source_id": "s35",
+      "title": "StatCan 2027 release schedule",
+      "url": "https://www150.statcan.gc.ca/n1/release-diffusion/2027-eng.pdf",
+      "publisher": "Statistics Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "StatCan 2027 release schedule"
+      ]
+    },
+    {
+      "source_id": "s36",
+      "title": "Bank of Canada schedule",
+      "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+      "publisher": "Bank of Canada",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "Bank of Canada schedule"
+      ]
+    },
+    {
+      "source_id": "s37",
+      "title": "December outlook",
+      "url": "https://www.rbc.com/en/economics/financial-markets-monthly/2026-closes-on-growth-resilience-and-tighter-monetary-policy/",
+      "publisher": "RBC Economics",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "December outlook"
+      ]
+    },
+    {
+      "source_id": "s38",
+      "title": "budget response",
+      "url": "https://canadianlabour.ca/federal-budget-takes-steps-on-affordability-but-leaves-major-gaps-in-worker-protections/",
+      "publisher": "Canadian Labour Congress",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "budget response"
+      ]
+    },
+    {
+      "source_id": "s39",
+      "title": "budget distribution analysis",
+      "url": "https://www.policyalternatives.ca//news-research/canadas-2026-federal-budget-show-disconnect-between-words-and-action/",
+      "publisher": "CCPA",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "budget distribution analysis"
+      ]
+    },
+    {
+      "source_id": "s40",
+      "title": "income tax and competitiveness commentary",
+      "url": "https://www.fraserinstitute.org/commentary/canada-needs-leadership-middle-and-upper-income-personal-income-taxes",
+      "publisher": "Fraser Institute",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "income tax and competitiveness commentary"
+      ]
+    },
+    {
+      "source_id": "s41",
+      "title": "oil-export expansion",
+      "url": "https://www.fraserinstitute.org/studies/economic-impact-doubling-canadas-oil-exports",
+      "publisher": "Fraser Institute",
+      "accessed_at": "2027-01-01T16:23:14.656966+00:00",
+      "supports": [
+        "oil-export expansion"
+      ]
+    }
+  ],
+  "series_files": [
+    "data/canadian-economy/2026-12-31/failures.json",
+    "data/canadian-economy/2026-12-31/series/month-end-scorecard.json"
+  ],
+  "chart_files": [],
+  "warnings": [
+    "November GDP and retail advance explicitly labeled. December-reference data not yet published. No January outcomes used."
+  ],
+  "report_family": "canadian-economy"
+}
